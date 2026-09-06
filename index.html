@@ -14,67 +14,6 @@
 </head>
 <body>
 
-  <!-- ===== ENQUIRY POPUP ===== -->
-  <div id="enquiryPopup" class="popup-overlay" role="dialog" aria-modal="true">
-    <div class="popup-box">
-      <button id="closePopup" class="popup-close" aria-label="Close">
-        <i class="fas fa-times"></i>
-      </button>
-      <div class="popup-logo">
-        <div class="popup-logo-icon emblem-text">ABS</div>
-        <div>
-          <strong class="logo-name">ABS Group of Schools</strong>
-          <span class="logo-tagline">CBSE & Matric Curricula</span>
-        </div>
-      </div>
-      <h2 class="popup-title">Admissions Open 2026–27</h2>
-      <p class="popup-sub">Fill in your details and our team will reach you shortly.</p>
-      <form id="enquiryForm" novalidate>
-        <div class="form-row2">
-          <div class="fg">
-            <label for="pName">Parent Name *</label>
-            <input type="text" id="pName" placeholder="Your full name" required />
-          </div>
-          <div class="fg">
-            <label for="cName">Child's Name *</label>
-            <input type="text" id="cName" placeholder="Child's name" required />
-          </div>
-        </div>
-        <div class="form-row2">
-          <div class="fg">
-            <label for="pPhone">Phone *</label>
-            <input type="tel" id="pPhone" placeholder="+91 XXXXX XXXXX" required />
-          </div>
-          <div class="fg">
-            <label for="pCampus">Campus Selection *</label>
-            <select id="pCampus" required>
-              <option value="group">ABS Group Hub (All Schools)</option>
-              <option value="korattur">ABS Global Smart School (Korattur)</option>
-              <option value="avadi">ABS Global Smart School (Avadi)</option>
-              <option value="jnroad">ABS Global Smart School (J.N. Road)</option>
-              <option value="mandhir">ABS Vidhya Mandhir (Thiruvallur)</option>
-              <option value="vidhyaalayaa">ABS Vidhyaalayaa Matric (Thiruvallur)</option>
-            </select>
-          </div>
-        </div>
-        <div class="fg">
-          <label for="pGrade">Seeking Grade</label>
-          <select id="pGrade">
-            <option value="">Select Grade</option>
-            <option>Nursery / LKG / UKG</option>
-            <option>Class I – V</option>
-            <option>Class VI – VIII</option>
-            <option>Class IX – X</option>
-            <option>Class XI – XII</option>
-          </select>
-        </div>
-        <button type="submit" class="btn-submit" id="enquirySubmit">
-          <i class="fas fa-paper-plane"></i> Submit Enquiry
-        </button>
-      </form>
-      <p class="popup-note"><i class="fas fa-shield-alt"></i> Your information is 100% secure and private.</p>
-    </div>
-  </div>
 
   <!-- ===== TOP BAR ===== -->
   <div class="topbar">
@@ -109,11 +48,11 @@
         <i class="fas fa-school switcher-icon"></i>
         <select class="campus-select-dropdown" onchange="switchCampus(this.value, true)" aria-label="Select Campus">
           <option value="group">ABS Group Hub (All Schools)</option>
-          <option value="korattur">ABS Global Smart School — Korattur (CBSE)</option>
-          <option value="avadi">ABS Global Smart School — Avadi (CBSE)</option>
-          <option value="jnroad">ABS Global Smart School — J.N. Road (CBSE)</option>
-          <option value="mandhir">ABS Vidhya Mandhir — Thiruvallur (CBSE)</option>
-          <option value="vidhyaalayaa">ABS Vidhyaalayaa — Thiruvallur (Matric)</option>
+          <option value="korattur">Korattur Campus (CBSE)</option>
+          <option value="avadi">Avadi Campus (CBSE)</option>
+          <option value="jnroad">J.N. Road Campus (CBSE)</option>
+          <option value="mandhir">ABS Vidhya Mandhir (CBSE)</option>
+          <option value="vidhyaalayaa">ABS Vidhyaalayaa (Matric)</option>
         </select>
       </div>
 
@@ -123,55 +62,56 @@
         <div class="nav-dropdown">
           <a href="#about" class="nav-item" id="nAbout">About Us <i class="fas fa-chevron-down"></i></a>
           <div class="dropdown-panel">
-            <a href="#about">Academic Director</a>
-            <a href="#about">Founder's Message</a>
-            <a href="#about">Management Team</a>
-            <a href="#about">Principal Desk</a>
-            <a href="#about">Mission, Vision &amp; Motto</a>
+            <a href="#about">About Institutions</a>
+            <a href="#vision-mission">Vision, Mission &amp; Motto</a>
+            <a href="#founder-msg">Founder's Message</a>
+            <a href="#academic-director">Academic Director</a>
+            <a href="#management">Management Committee</a>
           </div>
         </div>
 
         <div class="nav-dropdown">
-          <a href="#campus" class="nav-item" id="nCampus">Campus <i class="fas fa-chevron-down"></i></a>
+          <a href="#campusGridSection" class="nav-item" id="nCampus">Campuses <i class="fas fa-chevron-down"></i></a>
           <div class="dropdown-panel">
-            <a href="#facilities">Infrastructure</a>
-            <a href="#programs">Our Programs</a>
-            <a href="#campus">Environment Care</a>
+            <a href="#campusGridSection">Explore All 5 Campuses</a>
+            <a href="#facilities">Infrastructure (15 Pillars)</a>
+            <a href="#gallery">Campus Photo Gallery</a>
           </div>
         </div>
 
         <div class="nav-dropdown">
-          <a href="#academics" class="nav-item" id="nAcademics">Academics <i class="fas fa-chevron-down"></i></a>
+          <a href="#programs" class="nav-item" id="nAcademics">Academics <i class="fas fa-chevron-down"></i></a>
           <div class="dropdown-panel">
-            <a href="#academics">Discipline at ABS</a>
-            <a href="#academics">General Instructions</a>
-            <a href="#academics">Integrated NEET, IIT-JEE &amp; Robotics</a>
+            <a href="#programs">Curriculum &amp; Programs</a>
+            <a href="#programs">Integrated NEET &amp; IIT-JEE</a>
+            <a href="#discipline">Discipline at ABS</a>
           </div>
         </div>
 
+        <!-- EVENTS DROPDOWN (2024-2025, 2023-2024, 2022-2023) -->
         <div class="nav-dropdown">
-          <a href="#events" class="nav-item" id="nEvents">Events <i class="fas fa-chevron-down"></i></a>
-          <div class="dropdown-panel">
-            <a href="#events">2024 – 2025</a>
-            <a href="#events">2023 – 2024</a>
-            <a href="#events">2022 – 2023</a>
+          <a href="#events" class="nav-item nav-item-events" id="nEvents">
+            <i class="fas fa-layer-group"></i> EVENTS <i class="fas fa-caret-down"></i>
+          </a>
+          <div class="dropdown-panel year-dropdown">
+            <a href="#events" onclick="switchEventYear('2024-2025', event)">2024 - 2025</a>
+            <a href="#events" onclick="switchEventYear('2023-2024', event)">2023 - 2024</a>
+            <a href="#events" onclick="switchEventYear('2022-2023', event)">2022 - 2023</a>
           </div>
         </div>
 
+        <!-- ACHIEVEMENTS DROPDOWN -->
         <div class="nav-dropdown">
-          <a href="#achievements" class="nav-item" id="nAchieve">Achievements <i class="fas fa-chevron-down"></i></a>
-          <div class="dropdown-panel">
-            <a href="#achievements">Toppers 2024 – 2025</a>
+          <a href="#achievements" class="nav-item nav-item-achieve" id="nAchievements">
+            <i class="fas fa-graduation-cap"></i> ACHIEVEMENTS <i class="fas fa-caret-down"></i>
+          </a>
+          <div class="dropdown-panel year-dropdown">
+            <a href="#achievements">2024 - 2025</a>
+            <a href="#achievements">TOPPERS 2024 - 2025</a>
           </div>
         </div>
 
-        <div class="nav-dropdown">
-          <a href="#admission" class="nav-item" id="nAdmission">Admission <i class="fas fa-chevron-down"></i></a>
-          <div class="dropdown-panel">
-            <a href="#admission">Admission Process</a>
-            <a href="#admission">Admission Enquiry Form</a>
-          </div>
-        </div>
+        <a href="#contact" class="nav-item" id="nContact">Contact</a>
 
         <button class="btn-admission" id="navEnquiryBtn" onclick="openEnquiry(event)">
           <i class="fas fa-user-graduate"></i> Enquire Now
@@ -188,7 +128,7 @@
   <section id="home" class="hero">
     <div class="hero-slider">
       <!-- Slides are dynamically injected by script.js. Fallback structure included below. -->
-      <div class="hero-slide active" style="background-image: url('assets/school_hero_professional.png');">
+      <div class="hero-slide active" style="background-image: url('assets/vidhyamandhir_campus.jpg');">
         <div class="slide-overlay"></div>
         <div class="slide-content">
           <div class="slide-badge"><i class="fas fa-award"></i> ABS Group of Schools</div>
@@ -198,8 +138,8 @@
             <button class="btn-primary-hero" onclick="openEnquiry(event)">
               <i class="fas fa-user-graduate"></i> Apply for Admission
             </button>
-            <a href="#about" class="btn-secondary-hero">
-              <i class="fas fa-play-circle"></i> Discover More
+            <a id="campusExternalLinkBtn" href="https://absgroupschools.com" target="_blank" rel="noopener" class="btn-secondary-hero">
+              <i class="fas fa-external-link-alt"></i> Visit Official Site
             </a>
           </div>
         </div>
@@ -256,58 +196,262 @@
   </div>
 
   <!-- ===== CAMPUSES SELECTION GRID (Visible on Group Hub Only) ===== -->
-  <section id="campusGridSection" class="section bg-light-blue">
+  <!-- ===== CAMPUSES SELECTION HORIZONTAL STACKED PUSH (Razorpay Style) ===== -->
+  <section id="campusGridSection" class="section bg-light-blue stacked-scroll-section">
+    <!-- Section Header & Campus Selector Tabs -->
     <div class="container">
-      <div class="section-header-center">
+      <div class="section-header-center" style="margin-bottom: 20px;">
         <div class="section-label">Our Campuses</div>
-        <h2 class="section-heading">Explore Our <span class="text-maroon">Schools</span></h2>
-        <p class="section-sub">Select a school branch to view specific course details, dynamic updates, and campus resources.</p>
+        <h2 class="section-heading">Explore Our <span class="text-maroon">5 Schools</span></h2>
+        <p class="section-sub">Scroll down or click the tabs to preview each campus with horizontal stacked card push animation.</p>
+        
+        <!-- Campus Selector Tabs -->
+        <div class="h-stack-tabs" id="hStackTabs">
+          <button class="h-tab-btn active" data-index="0" onclick="goToStackedCard(0)">
+            <span class="h-tab-emblem">KOR</span> Korattur Campus
+          </button>
+          <button class="h-tab-btn" data-index="1" onclick="goToStackedCard(1)">
+            <span class="h-tab-emblem">AVD</span> Avadi Campus
+          </button>
+          <button class="h-tab-btn" data-index="2" onclick="goToStackedCard(2)">
+            <span class="h-tab-emblem">TJN</span> J.N. Road Campus
+          </button>
+          <button class="h-tab-btn" data-index="3" onclick="goToStackedCard(3)">
+            <span class="h-tab-emblem emblem-maroon">AVM</span> Vidhya Mandhir
+          </button>
+          <button class="h-tab-btn" data-index="4" onclick="goToStackedCard(4)">
+            <span class="h-tab-emblem emblem-red">AVS</span> Vidhyaalayaa Matric
+          </button>
+        </div>
       </div>
-      <div class="campuses-grid">
-        <!-- Campus Card 1: Korattur -->
-        <div class="campus-hub-card" onclick="switchCampus('korattur', true)">
-          <div class="ch-badge">CBSE</div>
-          <div class="ch-emblem">KOR</div>
-          <h3>ABS Global Smart School</h3>
-          <p class="ch-loc"><i class="fas fa-map-marker-alt"></i> Korattur, Chennai</p>
-          <p class="ch-desc">Flagship digital smart campus established in 2009. Offering advanced smart boards, fully-equipped labs, and NEET/JEE prep.</p>
-          <button class="ch-btn">Explore Campus <i class="fas fa-arrow-right"></i></button>
-        </div>
-        <!-- Campus Card 2: Avadi -->
-        <div class="campus-hub-card" onclick="switchCampus('avadi', true)">
-          <div class="ch-badge">CBSE</div>
-          <div class="ch-emblem">AVD</div>
-          <h3>ABS Global Smart School</h3>
-          <p class="ch-loc"><i class="fas fa-map-marker-alt"></i> Annanur, Avadi</p>
-          <p class="ch-desc">Lush environment at Mango Gardens. Renowned sports program, modern robotics training, and integrated study hours.</p>
-          <button class="ch-btn">Explore Campus <i class="fas fa-arrow-right"></i></button>
-        </div>
-        <!-- Campus Card 3: JN Road -->
-        <div class="campus-hub-card" onclick="switchCampus('jnroad', true)">
-          <div class="ch-badge">CBSE</div>
-          <div class="ch-emblem">TJN</div>
-          <h3>ABS Global Smart School</h3>
-          <p class="ch-loc"><i class="fas fa-map-marker-alt"></i> J.N. Road, Thiruvallur</p>
-          <p class="ch-desc">Located right in Thiruvallur town. Smart classrooms and comprehensive mentoring to help students reach district top ranks.</p>
-          <button class="ch-btn">Explore Campus <i class="fas fa-arrow-right"></i></button>
-        </div>
-        <!-- Campus Card 4: Vidhya Mandhir -->
-        <div class="campus-hub-card" onclick="switchCampus('mandhir', true)">
-          <div class="ch-badge">CBSE</div>
-          <div class="ch-emblem">AVM</div>
-          <h3>ABS Vidhya Mandhir</h3>
-          <p class="ch-loc"><i class="fas fa-map-marker-alt"></i> Iveli Agaram, Thiruvallur</p>
-          <p class="ch-desc">Established center of excellence. High-grade CBSE learning resources, massive playground facilities, and ethical focus.</p>
-          <button class="ch-btn">Explore Campus <i class="fas fa-arrow-right"></i></button>
-        </div>
-        <!-- Campus Card 5: Vidhyaalayaa -->
-        <div class="campus-hub-card" onclick="switchCampus('vidhyaalayaa', true)">
-          <div class="ch-badge matric">MATRIC</div>
-          <div class="ch-emblem">AVS</div>
-          <h3>ABS Vidhyaalayaa School</h3>
-          <p class="ch-loc"><i class="fas fa-map-marker-alt"></i> Iveli Agaram, Thiruvallur</p>
-          <p class="ch-desc">16+ years of board success. Production of consecutive district toppers under the Tamil Nadu Matriculation Board.</p>
-          <button class="ch-btn">Explore Campus <i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <!-- The Horizontal Scroll Runway Track -->
+    <div class="h-stacked-track" id="hStackedTrack">
+      <div class="h-stacked-sticky">
+        <div class="container h-stage-container">
+          
+          <!-- Prev / Next Floating Navigation Arrows -->
+          <button class="h-nav-arrow prev" id="hNavPrev" onclick="stepStackedCard(-1)" aria-label="Previous Campus">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="h-nav-arrow next" id="hNavNext" onclick="stepStackedCard(1)" aria-label="Next Campus">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+
+          <!-- Horizontal Cards Stack Deck -->
+          <div class="h-cards-deck" id="hCardsDeck">
+            
+            <!-- Card 0: Korattur -->
+            <div class="h-campus-card" data-index="0" onclick="switchCampus('korattur', true)">
+              <div class="stacked-card-inner">
+                <div class="stacked-card-info">
+                  <div>
+                    <div class="stacked-card-header">
+                      <div class="stacked-emblem-wrap">
+                        <div class="stacked-emblem">KOR</div>
+                        <div class="stacked-header-text">
+                          <h3>ABS Global Smart School</h3>
+                          <div class="stacked-loc"><i class="fas fa-map-marker-alt"></i> Korattur, Chennai</div>
+                        </div>
+                      </div>
+                      <span class="stacked-badge">CBSE Affil #1931489</span>
+                    </div>
+                    <p class="stacked-desc">Flagship digital smart campus established in 2009 (Code: 56501). Delivering world-class Pre-KG to Class XII education with modern digital tools, qualified educators, and integrated NEET/IIT-JEE prep.</p>
+                    <div class="stacked-highlights">
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> HD Smart Digiboards</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> NEET &amp; JEE Foundation</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> STEM &amp; Robotics Labs</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> 100% Board Pass Record</div>
+                    </div>
+                  </div>
+                  <div class="stacked-actions">
+                    <button class="stacked-btn-explore">Explore Campus <i class="fas fa-arrow-right"></i></button>
+                    <a href="https://absglobal.org" target="_blank" rel="noopener" class="stacked-btn-link" onclick="event.stopPropagation()">
+                      <i class="fas fa-external-link-alt"></i> Official Site
+                    </a>
+                  </div>
+                </div>
+                <div class="stacked-card-media">
+                  <img src="assets/korattur_campus.jpg" alt="ABS Global Smart School Korattur Campus" loading="lazy" />
+                  <div class="stacked-media-overlay">
+                    <span class="stacked-media-tag"><i class="fas fa-certificate"></i> Flagship CBSE Campus</span>
+                    <div class="stacked-media-caption"><i class="fas fa-map-pin"></i> Dr. YSR Street, Korattur</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 1: Avadi -->
+            <div class="h-campus-card" data-index="1" onclick="switchCampus('avadi', true)">
+              <div class="stacked-card-inner">
+                <div class="stacked-card-info">
+                  <div>
+                    <div class="stacked-card-header">
+                      <div class="stacked-emblem-wrap">
+                        <div class="stacked-emblem">AVD</div>
+                        <div class="stacked-header-text">
+                          <h3>ABS Global Smart School</h3>
+                          <div class="stacked-loc"><i class="fas fa-map-marker-alt"></i> Annanur, Avadi</div>
+                        </div>
+                      </div>
+                      <span class="stacked-badge">CBSE Affil #1931580</span>
+                    </div>
+                    <p class="stacked-desc">Lush 5-acre orchard setting at Mango Gardens (Code: 56598). Advanced sports training, modern robotics laboratories, digital interactive learning, and CLOBAS parent integration.</p>
+                    <div class="stacked-highlights">
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> 5-Acre Eco-Orchard Campus</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> Athletics Complex</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> CLOBAS Parent App</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> Integrated Coaching till 5 PM</div>
+                    </div>
+                  </div>
+                  <div class="stacked-actions">
+                    <button class="stacked-btn-explore">Explore Campus <i class="fas fa-arrow-right"></i></button>
+                    <a href="https://absglobalav.org" target="_blank" rel="noopener" class="stacked-btn-link" onclick="event.stopPropagation()">
+                      <i class="fas fa-external-link-alt"></i> Official Site
+                    </a>
+                  </div>
+                </div>
+                <div class="stacked-card-media">
+                  <img src="assets/avadi_campus.jpg" alt="ABS Global Smart School Avadi Campus" loading="lazy" />
+                  <div class="stacked-media-overlay">
+                    <span class="stacked-media-tag"><i class="fas fa-tree"></i> Mango Gardens Eco-Campus</span>
+                    <div class="stacked-media-caption"><i class="fas fa-map-pin"></i> Tonekala Camp Road, Avadi</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: JN Road -->
+            <div class="h-campus-card" data-index="2" onclick="switchCampus('jnroad', true)">
+              <div class="stacked-card-inner">
+                <div class="stacked-card-info">
+                  <div>
+                    <div class="stacked-card-header">
+                      <div class="stacked-emblem-wrap">
+                        <div class="stacked-emblem">TJN</div>
+                        <div class="stacked-header-text">
+                          <h3>ABS Global Smart School</h3>
+                          <div class="stacked-loc"><i class="fas fa-map-marker-alt"></i> J.N. Road, Thiruvallur</div>
+                        </div>
+                      </div>
+                      <span class="stacked-badge">CBSE Affil #1931689</span>
+                    </div>
+                    <p class="stacked-desc">Centrally situated right opposite Municipal Office on J.N. Road (Code: 56641). Smart classrooms, active science &amp; computer labs, and individualized mentoring for top board results.</p>
+                    <div class="stacked-highlights">
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> Prime Town-Center Hub</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> 1-on-1 Academic Mentoring</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> AC Auditorium &amp; Labs</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> Direct Municipal Connectivity</div>
+                    </div>
+                  </div>
+                  <div class="stacked-actions">
+                    <button class="stacked-btn-explore">Explore Campus <i class="fas fa-arrow-right"></i></button>
+                    <a href="https://absglobaljn.org" target="_blank" rel="noopener" class="stacked-btn-link" onclick="event.stopPropagation()">
+                      <i class="fas fa-external-link-alt"></i> Official Site
+                    </a>
+                  </div>
+                </div>
+                <div class="stacked-card-media">
+                  <img src="assets/jnroad_campus.jpg" alt="ABS Global Smart School J.N. Road Thiruvallur" loading="lazy" />
+                  <div class="stacked-media-overlay">
+                    <span class="stacked-media-tag"><i class="fas fa-landmark"></i> Town-Center Landmark</span>
+                    <div class="stacked-media-caption"><i class="fas fa-map-pin"></i> 16, JN Road, VM Nagar</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Vidhya Mandhir -->
+            <div class="h-campus-card card-mandhir" data-index="3" onclick="switchCampus('mandhir', true)">
+              <div class="stacked-card-inner">
+                <div class="stacked-card-info">
+                  <div>
+                    <div class="stacked-card-header">
+                      <div class="stacked-emblem-wrap">
+                        <div class="stacked-emblem emblem-maroon">AVM</div>
+                        <div class="stacked-header-text">
+                          <h3>ABS Vidhya Mandhir</h3>
+                          <div class="stacked-loc"><i class="fas fa-map-marker-alt"></i> Iveli Agaram, Thiruvallur</div>
+                        </div>
+                      </div>
+                      <span class="stacked-badge">CBSE Affil #1930290</span>
+                    </div>
+                    <p class="stacked-desc">Sprawling campus operating on the principle "Knowledge is Power" (Code: 55227). Dedicated in-house RO water plant, 15,000+ volume library, expansive athletic grounds, and entrance prep.</p>
+                    <div class="stacked-highlights">
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> In-House RO Water Plant</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> 15,000+ Book Library</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> Expansive Athletics Arena</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> Value &amp; Culture Education</div>
+                    </div>
+                  </div>
+                  <div class="stacked-actions">
+                    <button class="stacked-btn-explore">Explore Campus <i class="fas fa-arrow-right"></i></button>
+                    <a href="https://absvidhyamandhir.org" target="_blank" rel="noopener" class="stacked-btn-link" onclick="event.stopPropagation()">
+                      <i class="fas fa-external-link-alt"></i> Official Site
+                    </a>
+                  </div>
+                </div>
+                <div class="stacked-card-media">
+                  <img src="assets/vidhyamandhir_campus.jpg" alt="ABS Vidhya Mandhir Thiruvallur" loading="lazy" />
+                  <div class="stacked-media-overlay">
+                    <span class="stacked-media-tag" style="color: #5b2838;"><i class="fas fa-award"></i> Knowledge is Power</span>
+                    <div class="stacked-media-caption"><i class="fas fa-map-pin"></i> Thalakanchery Road, Thiruvallur</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4: Vidhyaalayaa -->
+            <div class="h-campus-card card-vidhyaalayaa" data-index="4" onclick="switchCampus('vidhyaalayaa', true)">
+              <div class="stacked-card-inner">
+                <div class="stacked-card-info">
+                  <div>
+                    <div class="stacked-card-header">
+                      <div class="stacked-emblem-wrap">
+                        <div class="stacked-emblem emblem-maroon" style="background:#a23633;">AVS</div>
+                        <div class="stacked-header-text">
+                          <h3>ABS Vidhyaalayaa School</h3>
+                          <div class="stacked-loc"><i class="fas fa-map-marker-alt"></i> Iveli Agaram, Thiruvallur</div>
+                        </div>
+                      </div>
+                      <span class="stacked-badge matric">Govt. TN Matric Board</span>
+                    </div>
+                    <p class="stacked-desc">17+ years of unbroken district board toppers under the Tamil Nadu State Board. Motto "Focus is Success" with active Road Safety Patrol, Scouts &amp; Guides, Vedic Math, and bus coverage.</p>
+                    <div class="stacked-highlights">
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> 17+ Years Board Toppers</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> Road Safety Patrol (RSP)</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> Bharat Scouts &amp; Guides</div>
+                      <div class="stacked-hl-item"><i class="fas fa-check"></i> Vedic Mathematics &amp; Arts</div>
+                    </div>
+                  </div>
+                  <div class="stacked-actions">
+                    <button class="stacked-btn-explore">Explore Campus <i class="fas fa-arrow-right"></i></button>
+                    <a href="https://absvidhyaalayaa.com" target="_blank" rel="noopener" class="stacked-btn-link" onclick="event.stopPropagation()">
+                      <i class="fas fa-external-link-alt"></i> Official Site
+                    </a>
+                  </div>
+                </div>
+                <div class="stacked-card-media">
+                  <img src="assets/vidhyaalayaa_campus.jpg" alt="ABS Vidhyaalayaa Matric School" loading="lazy" />
+                  <div class="stacked-media-overlay">
+                    <span class="stacked-media-tag" style="color: #a23633;"><i class="fas fa-trophy"></i> State Board Laurels</span>
+                    <div class="stacked-media-caption"><i class="fas fa-map-pin"></i> Iveli Agaram, Thiruvallur</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Bottom Progress Bar Indicator -->
+          <div class="h-stack-bottom-bar">
+            <div class="h-progress-track">
+              <div class="h-progress-fill" id="hProgressFill"></div>
+            </div>
+            <span class="h-progress-counter" id="hProgressCounter">1 of 5 · Korattur Campus</span>
+          </div>
+
         </div>
       </div>
     </div>
@@ -318,10 +462,10 @@
     <div class="container">
       <div class="two-col-grid">
         <div class="about-img-wrap">
-          <img src="assets/school_hero_professional.png" alt="ABS Campus View" class="about-main-img" loading="lazy" />
+          <img src="assets/vidhyamandhir_campus.jpg" alt="ABS Campus View" class="about-main-img" loading="lazy" />
           <div class="about-img-overlay">
             <div class="overlay-stat">
-              <span class="os-num about-years-badge-text">15+</span>
+              <span class="os-num about-years-badge-text">16+</span>
               <span class="os-txt">Years of Academic Excellence</span>
             </div>
           </div>
@@ -335,30 +479,30 @@
         </div>
         <div class="about-content">
           <div class="section-label">About Our Institution</div>
-          <h2 class="section-heading" id="aboutCampusHeading">ABS Group of Schools<br /><span class="text-maroon">Shaping Leaders of Tomorrow</span></h2>
-          <p class="body-text" id="aboutCampusText1">ABS Group of Schools is a leading educational trust established in 2009. We manage five state-of-the-art campuses designed to offer premium education to students of all backgrounds.</p>
-          <p class="body-text" id="aboutCampusText2">Our schools combine academic rigor with creative development, offering integrated IIT-JEE/NEET coaching, coding & robotics clubs, and rich co-curricular programs including sports, arts, karate, and yoga.</p>
+          <h2 class="section-heading" id="aboutCampusHeading">ABS Group of Schools<br /><span class="text-maroon">Transforming Children into Leaders of Tomorrow</span></h2>
+          <p class="body-text" id="aboutCampusText1">In 2009, ABS opened a new chapter in education. What began as an expression of gratitude to the hometown of Thiruvallur has grown into a premier educational group managing 5 acclaimed institutions across Greater Chennai and Thiruvallur with 3,000+ students, including 4 CBSE-affiliated institutions and 1 recognized Tamil Nadu Matriculation Higher Secondary School.</p>
+          <p class="body-text" id="aboutCampusText2">Our group combines academic brilliance, interactive digital smart classrooms, custom STEM/Robotics labs, sprawling sports arenas, and structured school-hours coaching for NEET and IIT-JEE to ensure students excel in higher education and life.</p>
 
           <div class="about-pillars">
             <div class="pillar">
               <div class="pillar-icon navy"><i class="fas fa-bullseye"></i></div>
               <div>
                 <h4>Our Mission</h4>
-                <p>To provide technology-driven, ethical education that empowers students with skills to become responsible global citizens.</p>
+                <p>To provide a vibrant forum for quality education with scientific temper, co-cultural learning, traditional Indian values, and global openness.</p>
               </div>
             </div>
             <div class="pillar">
               <div class="pillar-icon maroon"><i class="fas fa-eye"></i></div>
               <div>
                 <h4>Our Vision</h4>
-                <p>To be the leading educational institution creating confident, compassionate and highly competent future leaders.</p>
+                <p>To mould our students into compassionate, progressive, and professionally successful human beings responsive to global heritage in an atmosphere of caring &amp; sharing.</p>
               </div>
             </div>
             <div class="pillar">
               <div class="pillar-icon gold"><i class="fas fa-star"></i></div>
               <div>
-                <h4>Our Motto</h4>
-                <p>"Excellence in Education, Virtue in Life" — guiding every student to realize their maximum potential.</p>
+                <h4>Institutional Mottos</h4>
+                <p><strong>ABS Global:</strong> "Educate, Enlighten, Excel" &nbsp;|&nbsp; <strong>Vidhya Mandhir:</strong> "Knowledge is Power" &nbsp;|&nbsp; <strong>Vidhyaalayaa:</strong> "Focus is Success".</p>
               </div>
             </div>
           </div>
@@ -375,7 +519,194 @@
     </div>
   </section>
 
-  <!-- ===== WHY CHOOSE US ===== -->
+  <!-- ===== VISION, MISSION & MOTTO (MIGRATED FROM ABSGLOBAL.ORG) ===== -->
+  <section id="vision-mission" class="section bg-light-blue">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label">Institutional Philosophy</div>
+        <h2 class="section-heading">Vision, Mission &amp; <span class="text-maroon">Motto</span></h2>
+        <p class="section-sub">Imparting world-class schooling grounded in cultural heritage and modern technological excellence.</p>
+      </div>
+
+      <!-- Preamble from absglobal.org/mission.html -->
+      <div class="vm-preamble-box">
+        <div class="vm-preamble-badge"><i class="fas fa-flag"></i> With a View to Serve Our Hometown, We Have Begun a New Epoch</div>
+        <h3>Excellence at Par with Global Standards</h3>
+        <p>To serve the society of Thiruvallur and Chennai with international competence, ABS provides state-of-the-art facilities with a proper proportion of tradition and technology so that our students stand proudly at par with global peers.</p>
+        
+        <div class="vm-features-row">
+          <div class="vm-feat-item"><i class="fas fa-check-circle"></i> <span>Spacious classrooms with scientific ventilation &amp; lighting (min. 600 sq. ft each)</span></div>
+          <div class="vm-feat-item"><i class="fas fa-check-circle"></i> <span>Technology supported pan-India by Extra Marks digital interactive tools</span></div>
+          <div class="vm-feat-item"><i class="fas fa-check-circle"></i> <span>Faculty trained by IIT and IBM alumni with international pedagogical expertise</span></div>
+          <div class="vm-feat-item"><i class="fas fa-check-circle"></i> <span>CLOBAS Mobile Parent App (est. 2019-20) for real-time academic transparency</span></div>
+        </div>
+      </div>
+
+      <!-- 3 Core Cards: Vision, Mission, Motto -->
+      <div class="vm-cards-grid">
+        <div class="vm-card card-vision">
+          <div class="vm-card-icon"><i class="fas fa-eye"></i></div>
+          <h3>Our Vision</h3>
+          <p>It is our endeavour to mould our students to be compassionate, progressive and professionally successful human beings responsive to the global culture and heritage, in an environment of sharing &amp; caring. We believe that every child has a talent, which if fostered in a conducive environment will enhance his/her overall development. We strive to provide a lively, warm &amp; purposeful atmosphere for pursuit of excellence.</p>
+        </div>
+
+        <div class="vm-card card-mission">
+          <div class="vm-card-icon"><i class="fas fa-bullseye"></i></div>
+          <h3>Our Mission</h3>
+          <p>Our mission is to provide a vibrant forum for quality education, with a scientific temper, adaptive to the changing needs of time, to ensure all round development of the child and expose him/her to a wide spectrum of co-cultural learning. We garner the best values from Indian tradition and world cultures, creating genuine respect for national heritage while engendering a spirit of openness, respect and tolerance.</p>
+        </div>
+
+        <div class="vm-card card-motto">
+          <div class="vm-card-icon"><i class="fas fa-award"></i></div>
+          <h3>Our Motto</h3>
+          <p>The Motto of our school is <strong>‘Educate, Enlighten, Excel’</strong>. We strive to make our children proficient in any activity or subject they pursue. To achieve that we <strong>‘Educate’</strong> them through intellectual, moral and social instructions, <strong>‘Enlighten’</strong> them through greater knowledge and understanding to make them <strong>‘Excel’</strong> in every sphere of life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOUNDER'S MESSAGE (MIGRATED FROM ABSGLOBAL.ORG) ===== -->
+  <section id="founder-msg" class="section bg-white">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label">Visionary Leadership</div>
+        <h2 class="section-heading">Founder &amp; Chairman's <span class="text-maroon">Message</span></h2>
+        <p class="section-sub">Dedicated to transforming children into leaders of tomorrow through holistic empowerment.</p>
+      </div>
+
+      <div class="founder-grid">
+        <!-- Founder Portrait Column -->
+        <div class="founder-photo-wrap">
+          <img src="assets/abs_chairman.jpg" alt="Dr. S. Subramanian, Founder &amp; Chairman ABS Group of Schools" loading="lazy" />
+          <div class="founder-photo-overlay">
+            <h4>Dr. S. Subramanian</h4>
+            <p>M.B.B.S., D.C.H., Ph.D. · Founder &amp; Chairman</p>
+          </div>
+        </div>
+
+        <!-- Founder Text Column -->
+        <div class="founder-text-wrap">
+          <div class="founder-ideology-badge"><i class="fas fa-quote-left"></i> Focus &amp; Ideology of ABS</div>
+          <h3>Empowering Future Generations Through International-Standard Schooling</h3>
+          <p class="founder-lead">"Our focus is on transforming the children into leaders of tomorrow. We are realizing the long cherished dream of imparting education to excel in establishing ABS GROUP OF SCHOOLS, ABS VIDHYA MANDHIR (CBSE) stream (Pre-KG to Class XII) and ABS VIDHYAALAYAA (MATRIC) stream (Class VI to XII) which could be the best way of expressing our gratitude to our home town <strong>Thiruvallur</strong>."</p>
+          <p class="founder-lead">"We Indians of all sectors have to be empowered through education. Our children at ABS GROUP OF SCHOOLS shall be adequately educated to face the challenges of tomorrow with all confidence, robust physique, moral and ethical commitment paving way for the growth of the society."</p>
+          
+          <div class="founder-focus-title"><i class="fas fa-compass"></i> At ABS, We Focus On:</div>
+          <div class="founder-focus-list">
+            <div class="founder-focus-item"><i class="fas fa-check"></i> Enabling every student to acquire education suiting his/her aptitude.</div>
+            <div class="founder-focus-item"><i class="fas fa-check"></i> Steering students to orient lives with significant academic goals.</div>
+            <div class="founder-focus-item"><i class="fas fa-check"></i> Enhancing technological skills with modern educative tools.</div>
+            <div class="founder-focus-item"><i class="fas fa-check"></i> Providing value-based physical, mental, and spiritual development.</div>
+            <div class="founder-focus-item"><i class="fas fa-check"></i> Motivating students to accomplish individually as well as a team.</div>
+            <div class="founder-focus-item"><i class="fas fa-check"></i> Moulding students with eco-friendly attitude, civic sense &amp; patriotism.</div>
+            <div class="founder-focus-item"><i class="fas fa-check"></i> Tuning sensitivity to grow into morally &amp; socially responsible citizens.</div>
+            <div class="founder-focus-item"><i class="fas fa-check"></i> Promoting humanity, practicing and preserving our rich culture.</div>
+          </div>
+
+          <div class="founder-motto-callout">
+            <i class="fas fa-star"></i>
+            <span>"OUR MOTTO IS TO IMPART WORLD CLASS EDUCATION"</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACADEMIC DIRECTOR (MIGRATED FROM ABSGLOBAL.ORG) ===== -->
+  <section id="academic-director" class="section bg-light-blue">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label">Academic Direction</div>
+        <h2 class="section-heading">From the Academic <span class="text-maroon">Director's Desk</span></h2>
+      </div>
+
+      <div class="director-card">
+        <div class="director-header-wrap">
+          <div class="director-photo-wrap">
+            <img src="assets/management/vandana_sharma.png" alt="Mrs. Vandana Sharma, Academic Director" loading="lazy" />
+          </div>
+          <div class="director-title-text">
+            <h3>Mrs. Vandana Sharma</h3>
+            <span class="director-role-tag">Academic Director · ABS Institutions</span>
+          </div>
+        </div>
+
+        <div class="director-quote-box">
+          “True education enlightens the mind, strengthens character, and shapes the future.”
+        </div>
+
+        <div class="director-body-text">
+          <p>At ABS Institutions, education goes beyond textbooks and examinations. It is a purposeful journey aimed at nurturing compassionate, progressive, and professionally successful individuals who are responsive to global culture and heritage.</p>
+          <p>Rooted in an environment of love, sharing, and mutual respect, we firmly believe that every child is born with unique potential. Our role is to provide a supportive, vibrant, and value-driven learning atmosphere where this potential is nurtured, leading to the holistic development of the learner—academically, emotionally, socially, and ethically.</p>
+          <p>Guided by our mission, we provide a vibrant forum for quality education, grounded in scientific temper and adaptable to the changing needs of the time. Through a balanced blend of academics and co-curricular experiences, we focus on building confidence, character, and competence, preparing students to meet the challenges of today’s dynamic world.</p>
+          <p>Drawing inspiration from India’s rich cultural and spiritual heritage, while embracing global perspectives, we instill values of integrity, respect, empathy, tolerance, and responsibility. These values empower our students to make ethical choices and contribute meaningfully to society.</p>
+        </div>
+
+        <div class="director-signoff">
+          “As we educate minds with knowledge and hearts with values, we shape a generation ready to lead with wisdom, compassion, and purpose.”
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MANAGEMENT TEAM (MIGRATED FROM ABSGLOBAL.ORG) ===== -->
+  <section id="management" class="section bg-white">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label">Governance</div>
+        <h2 class="section-heading">Members of the <span class="text-maroon">Managing Committee</span></h2>
+        <p class="section-sub">Visionary leaders steering the ABS Group of Schools with decades of clinical, academic, and administrative expertise.</p>
+      </div>
+
+      <div class="mgmt-grid">
+        <div class="mgmt-card chairman">
+          <div class="mgmt-photo-wrap">
+            <img src="assets/management/subramanian.jpg" alt="Dr. S. Subramanian, Founder &amp; Chairman" loading="lazy" />
+          </div>
+          <h3>Dr. S. Subramanian</h3>
+          <div class="mgmt-role">Founder &amp; Chairman</div>
+          <p class="mgmt-desc">M.B.B.S., D.C.H., Ph.D. Eminent pediatrician, educationist, and visionary founder of ABS Institutions.</p>
+        </div>
+
+        <div class="mgmt-card">
+          <div class="mgmt-photo-wrap">
+            <img src="assets/management/prema.jpg" alt="Dr. Prema Subramanian, Treasurer" loading="lazy" />
+          </div>
+          <h3>Dr. Prema Subramanian</h3>
+          <div class="mgmt-role">Treasurer</div>
+          <p class="mgmt-desc">M.B.B.S., D.G.O. Senior medical practitioner and trustee overseeing institutional fiscal governance.</p>
+        </div>
+
+        <div class="mgmt-card">
+          <div class="mgmt-photo-wrap">
+            <img src="assets/management/sakthi.jpg" alt="Dr. S. Sakthi Balasundaram, Secretary" loading="lazy" />
+          </div>
+          <h3>Dr. S. Sakthi Balasundaram</h3>
+          <div class="mgmt-role">Secretary</div>
+          <p class="mgmt-desc">M.S., M.Ch. Chief institutional administrator guiding health initiatives and modern infrastructural growth.</p>
+        </div>
+
+        <div class="mgmt-card">
+          <div class="mgmt-photo-wrap">
+            <img src="assets/management/tholkappian.jpg" alt="CA M.S. Tholkappian, Trustee" loading="lazy" />
+          </div>
+          <h3>CA M.S. Tholkappian</h3>
+          <div class="mgmt-role">Trustee</div>
+          <p class="mgmt-desc">F.C.A., D.I.S.A. Senior Chartered Accountant ensuring audit compliance and corporate governance excellence.</p>
+        </div>
+
+        <div class="mgmt-card">
+          <div class="mgmt-photo-wrap">
+            <img src="assets/management/satish.jpg" alt="Dr. C. Satish, Director General - Academics" loading="lazy" />
+          </div>
+          <h3>Dr. C. Satish</h3>
+          <div class="mgmt-role">Director General - Academics</div>
+          <p class="mgmt-desc">National Awardee. 35+ years of distinguished CBSE leadership, former Principal of DAV Boys, Gopalapuram.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section bg-light-blue">
     <div class="container">
       <div class="section-header-center">
@@ -523,54 +854,164 @@
     </div>
   </section>
 
-  <!-- ===== FACILITIES (NAVY BG) ===== -->
+  <!-- ===== INFRASTRUCTURE & FACILITIES (MIGRATED FROM ABSGLOBAL.ORG) ===== -->
   <section id="facilities" class="section bg-navy">
     <div class="container">
       <div class="section-header-center light">
-        <div class="section-label light-label">World-Class Infrastructure</div>
-        <h2 class="section-heading white">Campus <span class="text-gold">Facilities</span></h2>
-        <p class="section-sub light-sub">Designed to inspire modern learning, digital capability, and physical excellence.</p>
+        <div class="section-label light-label">Institutional Infrastructure</div>
+        <h2 class="section-heading white">Campus <span class="text-gold">Infrastructure &amp; Facilities</span></h2>
+        <p class="section-sub light-sub">State-of-the-art facilities providing the ideal ambience for experiential, technology-enabled, and disciplined learning.</p>
       </div>
-      <div class="fac-grid">
-        <div class="fac-card" id="fac1">
-          <div class="fac-ic"><i class="fas fa-chalkboard"></i></div>
-          <h3>Smart Classrooms</h3>
-          <p>Interactive displays, HD project support, and fast networks in classrooms.</p>
+
+      <div class="fac-grid-15">
+        <!-- 1. Smart Classrooms -->
+        <div class="fac-card-15" id="fac1">
+          <div class="fac-card-thumb"><img src="assets/infra/smart_classroom.jpg" alt="Smart Classrooms" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-chalkboard"></i></div>
+            <h3>Smart Classrooms</h3>
+            <p>Bright, spacious rooms (minimum 600 sq. ft each) with scientific ventilation and lighting. Fitted with Extra Marks digital digi-boards and technology-enabled audio-visual presentations for conceptual clarity.</p>
+          </div>
         </div>
-        <div class="fac-card" id="fac2">
-          <div class="fac-ic"><i class="fas fa-flask"></i></div>
-          <h3>Modern Laboratories</h3>
-          <p>Equipped labs with advanced instruments and complete safety measures.</p>
+
+        <!-- 2. Science Laboratories -->
+        <div class="fac-card-15" id="fac2">
+          <div class="fac-card-thumb"><img src="assets/infra/science_lab.jpg" alt="Science Laboratories" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-flask"></i></div>
+            <h3>Science Laboratories</h3>
+            <p>Separate Physics, Chemistry, and Biology laboratories modeled to generate inquisitiveness and experiential learning, equipped with precision apparatus and comprehensive student safety measures.</p>
+          </div>
         </div>
-        <div class="fac-card" id="fac3">
-          <div class="fac-ic"><i class="fas fa-desktop"></i></div>
-          <h3>Computer Laboratories</h3>
-          <p>Individual terminals per student. Coding, AI, and IT literacy from middle school.</p>
+
+        <!-- 3. Computer Laboratories -->
+        <div class="fac-card-15" id="fac3">
+          <div class="fac-card-thumb"><img src="assets/infra/computer_lab.jpg" alt="Computer Laboratories" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-desktop"></i></div>
+            <h3>Computer Laboratories</h3>
+            <p>High-speed internet connectivity, latest hardware, software, and individual terminal access for every student to learn coding, artificial intelligence, and digital literacy in a fun, exploratory mode.</p>
+          </div>
         </div>
-        <div class="fac-card" id="fac4">
-          <div class="fac-ic"><i class="fas fa-book"></i></div>
-          <h3>Extensive Libraries</h3>
-          <p>Collection of books, journals, encyclopedias, and reference content.</p>
+
+        <!-- 4. Mathematics Laboratory -->
+        <div class="fac-card-15" id="fac4">
+          <div class="fac-card-thumb"><img src="assets/infra/math_lab.jpg" alt="Mathematics Laboratory" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-calculator"></i></div>
+            <h3>Mathematics Laboratory</h3>
+            <p>Experiential math learning center with dedicated kits, manipulatives, and models that facilitate conceptual learning and kindle analytical problem-solving under expert faculty guidance.</p>
+          </div>
         </div>
-        <div class="fac-card" id="fac5">
-          <div class="fac-ic"><i class="fas fa-running"></i></div>
-          <h3>Sports Facilities</h3>
-          <p>Playgrounds for Cricket, Football, Basketball, Kabaddi, and Track Events.</p>
+
+        <!-- 5. Central Library -->
+        <div class="fac-card-15" id="fac5">
+          <div class="fac-card-thumb"><img src="assets/infra/library.jpg" alt="Central Library (20,000+ Books)" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-book-reader"></i></div>
+            <h3>Central Library (20,000+ Books)</h3>
+            <p>Spacious library housing over 20,000 cataloged books, periodicals, and journals. Features internet research terminals with safety restrictions and certified librarians to guide student reading.</p>
+          </div>
         </div>
-        <div class="fac-card" id="fac6">
-          <div class="fac-ic"><i class="fas fa-music"></i></div>
-          <h3>Arts & Music Studios</h3>
-          <p>Creative spaces for learning visual arts, dance, classical and western music.</p>
+
+        <!-- 6. Art & Craft Studio -->
+        <div class="fac-card-15" id="fac6">
+          <div class="fac-card-thumb"><img src="assets/infra/art_studio.jpg" alt="Art & Craft Studio" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-paint-brush"></i></div>
+            <h3>Art &amp; Craft Studio</h3>
+            <p>Specialist teachers and dedicated studio equipment aiding students in visual arts, drawing, painting, craftwork, and sculptural design to foster boundless creativity.</p>
+          </div>
         </div>
-        <div class="fac-card" id="fac7">
-          <div class="fac-ic"><i class="fas fa-bus-alt"></i></div>
-          <h3>School Transport</h3>
-          <p>GPS tracking systems, security staff, and bus routes covering Chennai & Thiruvallur.</p>
+
+        <!-- 7. Music Studio -->
+        <div class="fac-card-15" id="fac7">
+          <div class="fac-card-thumb"><img src="assets/infra/music_studio.jpg" alt="Music & Vocal Studio" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-music"></i></div>
+            <h3>Music &amp; Vocal Studio</h3>
+            <p>Dedicated acoustically treated zone where trained music educators train students in vocal singing, instrumental basics, and advanced classical compositions free from external distraction.</p>
+          </div>
         </div>
-        <div class="fac-card" id="fac8">
-          <div class="fac-ic"><i class="fas fa-utensils"></i></div>
-          <h3>Hygienic Cafeteria</h3>
-          <p>Freshly prepared lunch and snacks menu adhering to standard safety norms.</p>
+
+        <!-- 8. Yoga Hall -->
+        <div class="fac-card-15" id="fac8">
+          <div class="fac-card-thumb"><img src="assets/infra/yoga_hall.jpg" alt="Yoga & Meditation Hall" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-spa"></i></div>
+            <h3>Yoga &amp; Meditation Hall</h3>
+            <p>Spacious hall for Indian spiritual discipline. Expert yogic masters teach breath control (Pranayama), Surya Namaskar, Asanas, and meditation for mental clarity, poise, and physical flexibility.</p>
+          </div>
+        </div>
+
+        <!-- 9. Campus IT Infrastructure -->
+        <div class="fac-card-15" id="fac9">
+          <div class="fac-card-thumb"><img src="assets/infra/it_infra.jpg" alt="Campus IT Infrastructure" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-network-wired"></i></div>
+            <h3>Campus IT Infrastructure</h3>
+            <p>High-speed networking across all learning spaces, smart classrooms, staff rooms, and administrative desks, supported by on-campus IT engineers with robust firewall and child-safe content filtering.</p>
+          </div>
+        </div>
+
+        <!-- 10. 24/7 Security & Safety -->
+        <div class="fac-card-15" id="fac10">
+          <div class="fac-card-thumb"><img src="assets/infra/safety_security.jpg" alt="24/7 Security & Surveillance" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-shield-alt"></i></div>
+            <h3>24/7 Security &amp; Surveillance</h3>
+            <p>Round-the-clock trained security officers and high-definition CCTV camera coverage across classrooms, labs, studios, and play fields, complemented by periodic mock fire-drills.</p>
+          </div>
+        </div>
+
+        <!-- 11. Sports Grounds & Arena -->
+        <div class="fac-card-15" id="fac11">
+          <div class="fac-card-thumb"><img src="assets/infra/sports_ground.jpg" alt="Sports Grounds & Athletics Arena" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-running"></i></div>
+            <h3>Sports Grounds &amp; Athletics Arena</h3>
+            <p>Expansive outdoor grounds enabling students to excel in Cricket, Football, Basketball, Kabaddi, and Track &amp; Field sports under certified Physical Education instructors.</p>
+          </div>
+        </div>
+
+        <!-- 12. Kids Play Area -->
+        <div class="fac-card-15" id="fac12">
+          <div class="fac-card-thumb"><img src="assets/infra/kids_play_area.jpg" alt="Kindergarten Play Area" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-shapes"></i></div>
+            <h3>Kindergarten Play Area</h3>
+            <p>Cheerful, buoyant early-childhood play arena equipped with certified safe, premium play apparatus and child-friendly soft flooring for energetic recreational development.</p>
+          </div>
+        </div>
+
+        <!-- 13. GPS-Tracked School Bus Fleet -->
+        <div class="fac-card-15" id="fac13">
+          <div class="fac-card-thumb"><img src="assets/infra/school_bus.jpg" alt="GPS-Tracked Bus Facility" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-bus-alt"></i></div>
+            <h3>GPS-Tracked Bus Facility</h3>
+            <p>Well-maintained buses equipped with speed governors, CCTV cameras, and live GPS tracking. Managed by verified Pilots (Drivers) and Lady Captains/Nannies with mandatory parent ID pickup checks.</p>
+          </div>
+        </div>
+
+        <!-- 14. CLOBAS Parent Mobile App -->
+        <div class="fac-card-15" id="fac14">
+          <div class="fac-card-thumb"><img src="assets/infra/clobas_parent_app.png" alt="CLOBAS Parent Mobile App" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-mobile-alt"></i></div>
+            <h3>CLOBAS Parent Mobile App</h3>
+            <p>Real-time parent communication app launched in 2019–20. Provides live daily attendance tracking, homework, class notes, marks, circulars, and instant two-way parent feedback.</p>
+          </div>
+        </div>
+
+        <!-- 15. Campus Health Clinic -->
+        <div class="fac-card-15" id="fac15">
+          <div class="fac-card-thumb"><img src="assets/infra/campus_clinic.jpg" alt="Campus Health Clinic" loading="lazy" /></div>
+          <div class="fac-card-content">
+            <div class="fac-ic"><i class="fas fa-heartbeat"></i></div>
+            <h3>Campus Health Clinic</h3>
+            <p>On-campus infirmary delivering immediate first aid, initial nursing assessments, and primary healthcare to students under clinical care protocols until parents arrive.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -601,7 +1042,7 @@
           <a href="#contact" class="btn-primary">Know More Details</a>
         </div>
         <div class="cocurr-img-wrap">
-          <img src="https://absglobal.org/assets/images/event/kirs-day1.jpg" alt="Co-curricular training" class="about-main-img" loading="lazy" />
+          <img src="assets/vidhyaalayaa_campus.jpg" alt="Co-curricular training" class="about-main-img" loading="lazy" />
           <div class="cocurr-badge">
             <i class="fas fa-trophy"></i>
             <div>
@@ -614,146 +1055,572 @@
     </div>
   </section>
 
-  <!-- ===== ACHIEVEMENTS ===== -->
+  <!-- ===== DISCIPLINE AT ABS (MIGRATED FROM ABSGLOBAL.ORG) ===== -->
+  <section id="discipline" class="section bg-white">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label">Character &amp; Conduct</div>
+        <h2 class="section-heading">Discipline at <span class="text-maroon">ABS Institutions</span></h2>
+        <p class="section-sub">Along with knowledge, our students develop essential life skills, mutual respect, and social behavior.</p>
+      </div>
+
+      <div class="disc-grid">
+        <div class="disc-card">
+          <div class="disc-number">1</div>
+          <div>
+            <h4>Respect &amp; Traditional Greeting</h4>
+            <p>Pupils greet one another and their teachers with the traditional <strong>“Namaste”</strong>. Behavior towards parents, elders, and visitors is marked with deep respect and obedience.</p>
+          </div>
+        </div>
+
+        <div class="disc-card">
+          <div class="disc-number">2</div>
+          <div>
+            <h4>Classroom Decorum</h4>
+            <p>On a teacher entering the classroom, pupils rise and remain standing until told to sit. Orderliness, active listening, and decorum are maintained at all times.</p>
+          </div>
+        </div>
+
+        <div class="disc-card">
+          <div class="disc-number">3</div>
+          <div>
+            <h4>Punctuality &amp; Regularity</h4>
+            <p>Regular attendance and punctuality are strictly insisted upon. Pupils must arrive on school premises well before the morning assembly bell rings.</p>
+          </div>
+        </div>
+
+        <div class="disc-card">
+          <div class="disc-number">4</div>
+          <div>
+            <h4>Neat Uniform &amp; Grooming</h4>
+            <p>Students must attend school neatly dressed in prescribed uniform, polished shoes, clean trimmed nails, and groomed hair, representing institutional pride.</p>
+          </div>
+        </div>
+
+        <div class="disc-card">
+          <div class="disc-number">5</div>
+          <div>
+            <h4>Campus English Fluency</h4>
+            <p>English must be spoken at all times in the school premises to develop fluency, communication confidence, and global expression.</p>
+          </div>
+        </div>
+
+        <div class="disc-card">
+          <div class="disc-number">6</div>
+          <div>
+            <h4>Care for Property &amp; Ecology</h4>
+            <p>School property, laboratories, and library books must be safeguarded. Students are nurtured with an eco-friendly attitude, civic sense, and patriotism.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS & TOPPERS 2024-2025 (MIGRATED FROM ABSGLOBAL.ORG) ===== -->
   <section id="achievements" class="section bg-light-blue">
     <div class="container">
       <div class="section-header-center">
         <div class="section-label">Institutional Pride</div>
-        <h2 class="section-heading">Achievements & <span class="text-maroon">Top Scorers</span></h2>
-        <p class="section-sub">Our students represent our values by excelling in state-level boards, Olympiads, and athletic meets.</p>
+        <h2 class="section-heading">Achievements &amp; <span class="text-maroon">Toppers 2024–2025</span></h2>
+        <p class="section-sub">Official academic toppers, centum scorers, and laurels from absglobal.org/achievement-2024.html.</p>
       </div>
+
+      <!-- Official Toppers 2024-2025 Showcase Banner -->
+      <div class="toppers-banner-wrap">
+        <img src="assets/toppers_2024_2025.jpg" alt="ABS Group Board Examination Toppers 2024-2025" class="toppers-banner-img" />
+      </div>
+
       <div class="achieve-grid">
         <div class="achieve-card gold-card" id="ach1">
           <div class="ach-icon"><i class="fas fa-trophy"></i></div>
-          <h3>100% Board Results</h3>
-          <p>Consistent record of 100% pass percentages in CBSE and State Matric Board exams.</p>
-          <div class="ach-year">2010 – 2025</div>
+          <h3>100% Board Pass Results</h3>
+          <p>Unbroken 100% pass percentages in CBSE Class X &amp; XII and Tamil Nadu State Matric Board examinations.</p>
+          <div class="ach-year">2010 – 2025 Unbroken Record</div>
         </div>
         <div class="achieve-card navy-card" id="ach2">
           <div class="ach-icon"><i class="fas fa-medal"></i></div>
           <h3>District Top Scorers</h3>
-          <p>Multiple students securing top scores (>95%) in core science and math subjects.</p>
-          <div class="ach-year">2024 – 2025</div>
+          <p>Multiple students securing top ranks and centum marks (100/100) in Mathematics, Science, and Social Sciences.</p>
+          <div class="ach-year">Toppers 2024 – 2025</div>
         </div>
         <div class="achieve-card maroon-card" id="ach3">
-          <div class="ach-icon"><i class="fas fa-futbol"></i></div>
-          <h3>District Sports Champions</h3>
-          <p>Gold and silver rankings in district-level athletics, kabaddi and cricket tournaments.</p>
-          <div class="ach-year">2023 – 2024</div>
+          <div class="ach-icon"><i class="fas fa-user-md"></i></div>
+          <h3>Integrated NEET &amp; JEE Ranks</h3>
+          <p>High qualifying percentages in national NEET Medical and IIT-JEE Engineering entrance examinations.</p>
+          <div class="ach-year">Entrance Coaching Cohort</div>
         </div>
         <div class="achieve-card green-card" id="ach4">
-          <div class="ach-icon"><i class="fas fa-palette"></i></div>
-          <h3>Cultural Trophies</h3>
-          <p>Top institutional trophy awards in major Inter-School Cultural Fests in Chennai.</p>
-          <div class="ach-year">2022 – 2025</div>
+          <div class="ach-icon"><i class="fas fa-running"></i></div>
+          <h3>District Sports Champions</h3>
+          <p>Gold and silver medals in district-level athletics, kabaddi, badminton, karate, and cricket tournaments.</p>
+          <div class="ach-year">State Athletic Meets</div>
         </div>
         <div class="achieve-card purple-card" id="ach5">
           <div class="ach-icon"><i class="fas fa-robot"></i></div>
-          <h3>Robotics & Science Fairs</h3>
-          <p>National recognition for student innovators at the Young Scientists Olympiad.</p>
-          <div class="ach-year">2023 – 2024</div>
+          <h3>Robotics &amp; Science Fairs</h3>
+          <p>State and national level awards for student robotics models, AI projects, and Science Olympiad exhibits.</p>
+          <div class="ach-year">Young Innovators Award</div>
         </div>
         <div class="achieve-card teal-card" id="ach6">
-          <div class="ach-icon"><i class="fas fa-newspaper"></i></div>
-          <h3>Press & Media Coverage</h3>
-          <p>Highly featured in regional newspapers for outstanding social projects and results.</p>
-          <div class="ach-year">2022 – 2024</div>
+          <div class="ach-icon"><i class="fas fa-award"></i></div>
+          <h3>Cultural &amp; Literary Laurels</h3>
+          <p>Overall championship trophies in Inter-School dance, drama, multilingual debate, and oratory competitions.</p>
+          <div class="ach-year">Cultural Fests 2024–2025</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== TESTIMONIALS ===== -->
-  <section class="section bg-white">
+  <!-- ===== SCHOOL EVENTS MULTI-YEAR FORMAT (MIGRATED FROM ABSGLOBAL.ORG) ===== -->
+  <section id="events" class="section bg-white">
     <div class="container">
       <div class="section-header-center">
-        <div class="section-label">Feedback</div>
-        <h2 class="section-heading">What <span class="text-maroon">Parents Say</span></h2>
+        <div class="section-label">School Events &amp; Celebrations</div>
+        <h2 class="section-heading">Campus <span class="text-maroon">Events &amp; Celebrations</span></h2>
+        <p class="section-sub">Comprehensive multi-year celebration archives, guest lectures, and cultural milestones from absglobal.org.</p>
       </div>
-      <div class="testi-slider" id="testiSlider">
-        <div class="testi-track" id="testiTrack">
-          <div class="testi-card">
-            <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p>"The dynamic environment at ABS Global has brought a fantastic shift in my daughter. The teachers are very passionate and she loves attending school every single day."</p>
-            <div class="testi-author">
-              <div class="testi-av" style="background:#1a3c6e;">SR</div>
-              <div>
-                <strong>Sunitha Raj</strong>
-                <span>Parent · Class X Student</span>
-              </div>
-            </div>
-          </div>
-          <div class="testi-card">
-            <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p>"Smart boards combined with dedicated mentors made my son highly independent in his studies. His Board scores were spectacular. Strongly recommend ABS!"</p>
-            <div class="testi-author">
-              <div class="testi-av" style="background:#a23633;">MK</div>
-              <div>
-                <strong>Mohan Kumar</strong>
-                <span>Parent · Class XII Student</span>
-              </div>
-            </div>
-          </div>
-          <div class="testi-card">
-            <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p>"The CLOBAS mobile application helps us keep a clear track of homework and attendance daily. Very transparent and responsive management."</p>
-            <div class="testi-author">
-              <div class="testi-av" style="background:#c47c00;">PL</div>
-              <div>
-                <strong>Priya Lakshmi</strong>
-                <span>Parent · Class VI Student</span>
-              </div>
-            </div>
-          </div>
-          <div class="testi-card">
-            <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p>"My children study at the Thiruvallur campus. The balanced focus on entrance preparation alongside sports and values is exactly what we wanted."</p>
-            <div class="testi-author">
-              <div class="testi-av" style="background:#2e7d32;">VN</div>
-              <div>
-                <strong>Vijay Narayanan</strong>
-                <span>Parent · Class VIII Student</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="testi-controls">
-          <button class="tc-btn" id="testiPrev" onclick="slideTesti(-1)" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
-          <div class="testi-dots" id="testiDots"></div>
-          <button class="tc-btn" id="testiNext" onclick="slideTesti(1)" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ===== GALLERY ===== -->
-  <section id="events" class="section bg-light-blue">
-    <div class="container">
-      <div class="section-header-center">
-        <div class="section-label">Campus Life</div>
-        <h2 class="section-heading">Events & <span class="text-maroon">Gallery</span></h2>
-        <p class="section-sub">A glance at the colorful celebrations, events, and student milestones.</p>
+      <!-- ACADEMIC YEAR FORMAT STRIP (MATCHING USER SPECIFICATION) -->
+      <div class="event-year-header-strip">
+        <h3 class="event-year-title">
+          EVENTS <span class="event-slash">/</span> <span id="activeYearDisplay">2024 - 2025</span>
+        </h3>
+        <div class="event-year-tabs">
+          <button class="event-year-btn active" onclick="switchEventYear('2024-2025', event)">2024 - 2025</button>
+          <button class="event-year-btn" onclick="switchEventYear('2023-2024', event)">2023 - 2024</button>
+          <button class="event-year-btn" onclick="switchEventYear('2022-2023', event)">2022 - 2023</button>
+        </div>
       </div>
-      <div class="gallery-grid" id="galleryGrid">
-        <div class="gal-item tall" id="gal1">
-          <img src="assets/school_hero_professional.png" alt="ABS Group Campus" loading="lazy" />
-          <div class="gal-overlay"><span>Our Campus Infrastructure</span></div>
+
+      <!-- ================= PANE 1: 2024 - 2025 ================= -->
+      <div class="events-year-pane active" id="pane-2024-2025" style="margin-bottom: 48px;">
+        <div class="events-showcase-grid">
+          
+          <!-- Event 1: Independence Day -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/independence_day_1.png" alt="78th Independence Day Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> 15th August 2024</span>
+              <span class="event-category-badge">National Day</span>
+            </div>
+            <div class="event-card-body">
+              <h3>78th Independence Day Celebration</h3>
+              <p>Celebrated at ABS Global Smart School, Korattur with resounding success. The program began with the hoisting of the National Flag. Students demonstrated patriotism through trilingual speeches, patriotic choral songs, classical and fusion dances, and a scintillating kindergarten peace performance.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> English speeches: Sanjana Sree &amp; Abdia Fathima</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Hindi: Tesia Mathew · Tamil: Lauren Drusilla</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Classical &amp; fusion patriotic dance ensemble</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 2: Yoga Day -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/yoga_day_1.png" alt="International Yoga Day" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> 21st June 2024</span>
+              <span class="event-category-badge">Health &amp; Wellness</span>
+            </div>
+            <div class="event-card-body">
+              <h3>International Yoga Day</h3>
+              <p>Celebrated with much fervour under the theme <strong>"Yoga for Self and Society"</strong>, emphasizing personal well-being and social harmony. Students performed Asanas, Pranayama, and Surya Namaskar with spectacular synchronicity, concluding with an address by Advitha (Grade 7A) and a 2-minute meditation.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Theme address by Advitha (Grade 7 A)</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Synchronized Surya Namaskar &amp; Pranayama</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Guided 2-minute mindfulness meditation</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 3: Doctors Day -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/doctors_day_1.png" alt="National Doctors Day" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> 1st July 2024</span>
+              <span class="event-category-badge">Guest Lecture</span>
+            </div>
+            <div class="event-card-body">
+              <h3>National Doctors Day</h3>
+              <p>Honoring medical professionals, reputed radiation oncologist <strong>Dr. T.N. Vijayshree</strong> graced the occasion as Guest of Honour, providing expert counsel on healthy lifestyle habits. Accompanied by student mime performances, an English address by Nidhi Manoj (Grade 9), and tiny tots in doctor attire.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Guest of Honour: Dr. T.N. Vijayshree (Oncologist)</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Speech by Nidhi Manoj · Student Mime Show</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Graced by Principal Mrs. Gowri Dinesh &amp; VP Mrs. Anusha</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 4: Children's Day & Christmas -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/christmas_1.jpg" alt="Children's Day & Christmas Celebrations" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> Festive Assembly</span>
+              <span class="event-category-badge">Celebration</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Children's Day &amp; Christmas Celebrations</h3>
+              <p>Vibrant festivities featuring student musical ensembles, a symbolic manger and nativity skit, multilingual medleys by teachers, the arrival of Santa Claus, sweet distribution, and a concluding blessing address by Director General - Academics <strong>Dr. C. Satish</strong>.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Nativity skit, carol medleys &amp; Santa Claus</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Keynote blessings by DGA Dr. C. Satish</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> High-energy dance and sweet distribution</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 5: Educational Tour -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/postal_tour_1.jpg" alt="Postal Department Educational Tour" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> Experiential Tour</span>
+              <span class="event-category-badge">Field Trip</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Postal Department Educational Tour</h3>
+              <p>Kindergarten UKG students went on an educational visit to the local Post Office to learn communication history and postal methodologies. Each child wrote a Pongal greeting card and posted it directly to their home address, creating a delightful real-world learning milestone.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Real-world postal sorting and mailing orientation</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Handwritten greeting cards posted to parents</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Experiential learning for early childhood classes</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 6: Dance & Green Diwali -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/dance_competition.jpg" alt="Rhythm of Life Solo Dance & Safe Green Diwali" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> Cultural &amp; Eco Events</span>
+              <span class="event-category-badge">Inter-House</span>
+            </div>
+            <div class="event-card-body">
+              <h3>"Rhythm of Life" &amp; Safe Green Diwali</h3>
+              <p>Inter-House Solo Dance Competition for Class I to V students featuring thrilling classical and contemporary routines. Followed by Safe &amp; Green Diwali celebrations featuring trilingual speeches in English, Hindi, and Tamil on eco-friendly festivals.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> "Rhythm of Life" Inter-House solo dance contest</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Multilingual student speeches on Green Diwali</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Trophies awarded to winning student houses</div>
+              </div>
+            </div>
+          </div>
+
         </div>
-        <div class="gal-item" id="gal2">
-          <img src="assets/smart_classroom.png" alt="Smart Classrooms" loading="lazy" />
-          <div class="gal-overlay"><span>Digital Technology Integration</span></div>
+      </div>
+
+      <!-- ================= PANE 2: 2023 - 2024 ================= -->
+      <div class="events-year-pane" id="pane-2023-2024" style="margin-bottom: 48px;">
+        <div class="events-showcase-grid">
+
+          <!-- Event 2.1: Mathematics Day -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/maths_day_2023.jpg" alt="National Mathematics Day Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> 22nd December 2023</span>
+              <span class="event-category-badge">Academic Fest</span>
+            </div>
+            <div class="event-card-body">
+              <h3>National Mathematics Day &amp; Ramanujan Expo</h3>
+              <p>Celebrated at ABS Korattur with zeal and enthusiasm to honor legendary mathematician Dr. Srinivasa Ramanujan. Students conducted interactive math model expos, geometric puzzles, analytical charts, and equation solving under faculty guidance. Director General - Academics Dr. C. Satish commended the students' innovative projects.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Interactive student mathematical models &amp; charts</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Keynote on Ramanujan by DGA Dr. C. Satish</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Analytical problem solving games for primary grades</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 2.2: Christmas 2023 -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/xmas_2023.jpg" alt="Grand Christmas Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> 22nd December 2023</span>
+              <span class="event-category-badge">Festive Assembly</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Grand Christmas &amp; New Year Celebrations</h3>
+              <p>Celebrated in a grand manner in presence of DGA Dr. C. Satish, Principal Mrs. Gowri Dinesh, HM Mrs. Anusha Aravind, and KG Coordinator Mrs. Geetha. Included melodious choral performances by faculty, angelic medleys of Christmas Carols, classical dances, and the Nativity skit portraying the birth of Christ.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Nativity skit, carol medleys &amp; rocking western dance</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Faculty musical performance &amp; tiny tots dance</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Season greetings by Principal &amp; Headmistress</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 2.3: Vinayagar Chaturthi -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/chaturthi_2023.jpg" alt="Vinayagar Chaturthi Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> September 2023</span>
+              <span class="event-category-badge">Cultural Fest</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Vinayagar Chaturthi Celebrations</h3>
+              <p>Ganesh Chaturthi was celebrated across campuses to inculcate reverence for cultural roots and spiritual harmony. Students recited traditional shlokas, presented classical dance dramas on Lord Ganesha, and crafted eco-friendly clay idols to spread environmental preservation awareness.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Traditional shlokas &amp; devotional devotional choir</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Eco-friendly clay Vinayagar crafting workshop</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Traditional cultural attire across primary classes</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 2.4: Krishna Jayanthi -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/krishna_2023.jpg" alt="Krishna Jayanthi Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> September 2023</span>
+              <span class="event-category-badge">Cultural Assembly</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Gokulashtami &amp; Krishna Jayanthi Fest</h3>
+              <p>Tiny tots from Pre-KG to Class II celebrated Gokulashtami dressed in vibrant Radha and Krishna costumes. The campus reverberated with flute melodies, playful dance enactments of Lord Krishna's childhood leelas, traditional Dahi Handi assemblies, and sweet distribution.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Tiny tots dressed as cute Radhas and Krishnas</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Flute melody presentations &amp; Raas Leela dances</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Butter distribution and blessing ceremonies</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 2.5: Teachers Day -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/teachers_2023.jpg" alt="Teachers Day Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> 5th September 2023</span>
+              <span class="event-category-badge">Special Assembly</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Teachers Day &amp; Guru Vandana</h3>
+              <p>Honoring the birth anniversary of Bharat Ratna Dr. Sarvepalli Radhakrishnan. Senior students conducted the morning assembly, delivered heart-warming gratitude tributes, presented musical and cultural performances, and felicitated their mentors with personalized tokens of respect.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Student-led morning assembly and speech tributes</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Faculty recognition by School Management</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Cultural dance &amp; drama expressing student gratitude</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 2.6: Onam Celebrations -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/onam_2023.png" alt="Onam Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> August 2023</span>
+              <span class="event-category-badge">Harvest Fest</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Onam Fest &amp; Grand Athapookalam</h3>
+              <p>A joyous festival of unity and harvest harmony celebrated with students creating a stunning floral carpet (Pookalam) in the campus atrium. Featuring traditional Thiruvathira folk dance performances, Onam songs, and speeches on equality, brotherhood, and cultural brotherhood.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Grand floral carpet (Athapookalam) design</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Graceful Thiruvathira folk dance presentations</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Traditional attire and cultural unity messages</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 2.7: 77th Independence Day -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/independence_2023.jpg" alt="77th Independence Day Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> 15th August 2023</span>
+              <span class="event-category-badge">National Day</span>
+            </div>
+            <div class="event-card-body">
+              <h3>77th Independence Day Celebrations</h3>
+              <p>Celebrated with supreme patriotic dignity. The National Tricolour was unfurled followed by the National Anthem. Students performed house-wise disciplined march pasts, karate martial arts demonstrations, and rendered patriotic multi-lingual choral medleys honoring national freedom heroes.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> House-wise disciplined march past &amp; salute</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Karate &amp; martial arts self-defense showcase</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Patriotic musical medleys in Tamil, Hindi &amp; English</div>
+              </div>
+            </div>
+          </div>
+
         </div>
-        <div class="gal-item" id="gal3">
-          <img src="assets/students_sports.png" alt="Sports Tournaments" loading="lazy" />
-          <div class="gal-overlay"><span>Athletics & sports achievements</span></div>
+      </div>
+
+      <!-- ================= PANE 3: 2022 - 2023 ================= -->
+      <div class="events-year-pane" id="pane-2022-2023" style="margin-bottom: 48px;">
+        <div class="events-showcase-grid">
+
+          <!-- Event 3.1: Tamil New Year -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/tamil_new_year_2022.jpg" alt="Tamil New Year Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> 13th April 2023</span>
+              <span class="event-category-badge">State Festival</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Tamil New Year Cultural Fest</h3>
+              <p>Celebrated in a magnificent way at ABS Global Smart School. Students were dressed in traditional attire to exemplify the heritage of Tamil culture. Primary kids started the event with wishes followed by an English address highlighting the day's importance, kindergarten songs, and rhythmic classical and folk dances.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Traditional Tamil attire showcasing ethnic pride</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Classical, semi-classical &amp; folk dance performances</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Principal and Headmistress blessing addresses</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 3.2: Annual Day Ranglahari -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/annual_day_2022.jpg" alt="Annual Day Celebration Ranglahari" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> Grand Annual Day</span>
+              <span class="event-category-badge">Mega Gala</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Annual Day "RANGLAHARI" at Raja Annamalai Mandram</h3>
+              <p>The first Annual Day celebration of ABS Global Smart School, Korattur was held at Raja Annamalai Mandram in a magnificent way. Chief Guest Mr. Kanagaraj (Founder &amp; Chairman - SVS Group &amp; Jaya Group) joined the Board of Management. Over 150 students performed and rolling academic and sports trophies were awarded.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Chief Guest Mr. Kanagaraj (Founder, SVS Group)</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> 150+ students on stage in the "Ranglahari" fest</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Meritorious academic &amp; national sports awards</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 3.3: 74th Republic Day -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/republic_2022.jpg" alt="74th Republic Day Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> 26th January 2023</span>
+              <span class="event-category-badge">National Day</span>
+            </div>
+            <div class="event-card-body">
+              <h3>74th Republic Day Celebrations</h3>
+              <p>Commemorating India's constitutional spirit with majestic solemnity. The National Flag was unfurled, accompanied by patriotic choral songs, synchronized drills by student houses, and trilingual speeches highlighting civic responsibility, national integrity, and constitutional values.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> National flag unfurling and constitutional pledge</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Disciplined student house formation drills</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Trilingual student speeches on Indian democracy</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 3.4: Pongal Harvest Festival -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/pongal_2022.jpg" alt="Pongal Celebration" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> January 2023</span>
+              <span class="event-category-badge">Harvest Fest</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Samathuva Pongal Celebrations</h3>
+              <p>A joyous celebration of agrarian heritage. Traditional sweet Pongal was prepared in decorated earthen pots on campus amidst festive chantings of <em>"Pongalo Pongal"</em>. Students performed Oyilattam, Karagattam, and Kummi folk dances in village setting backdrops.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Traditional earthen pot sweet Pongal preparation</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Folk dances: Oyilattam, Karagattam &amp; Kummi</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Rural cultural expo and sugarcane distribution</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 3.5: Educational Field Trip -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/educational_2022.jpg" alt="Educational Field Trip" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> Experiential Learning</span>
+              <span class="event-category-badge">Field Trip</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Educational &amp; Nature Field Excursion</h3>
+              <p>Primary students embarked on an educational outdoor field excursion designed to encourage environmental observation and practical discovery. Guided by educators, students studied botanical biodiversity, natural ecosystems, and local heritage structures.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Hands-on botanical &amp; environmental observations</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Safe faculty-guided outdoor student learning</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Interactive student field log note submission</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 3.6: Christmas 2022 -->
+          <div class="event-card">
+            <div class="event-card-thumb">
+              <img src="assets/events/christmas_2022.jpg" alt="Christmas Celebration 2022" loading="lazy" />
+            </div>
+            <div class="event-card-header">
+              <span class="event-date-pill"><i class="fas fa-calendar-alt"></i> December 2022</span>
+              <span class="event-category-badge">Festive Assembly</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Christmas Celebration &amp; Season of Joy</h3>
+              <p>Vibrant festivities featuring the school choir singing traditional Christmas carols, an expressive Nativity play depicting the birth of Christ, the arrival of Santa Claus spreading holiday happiness, and inspiring keynote addresses on charity, peace, and universal fellowship.</p>
+              <div class="event-highlights-list">
+                <div class="event-hl-item"><i class="fas fa-check"></i> Melodious student choral carols &amp; nativity skit</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Santa Claus entry and joy distribution</div>
+                <div class="event-hl-item"><i class="fas fa-check"></i> Holiday goodwill message by School Management</div>
+              </div>
+            </div>
+          </div>
+
         </div>
-        <div class="gal-item wide" id="gal4">
-          <img src="https://absglobal.org/assets/images/event/onam1.jpg" alt="Vibrant Cultural Events" loading="lazy" />
-          <div class="gal-overlay"><span>Cultural Day Celebrations</span></div>
+      </div>
+
+      <!-- Authentic Campus Photo Gallery -->
+      <div id="gallery" style="padding-top: 20px;">
+        <div class="section-header-center" style="margin-bottom: 24px;">
+          <div class="section-label">Campus Visuals</div>
+          <h3 style="font-family: 'Poppins', sans-serif; font-size: 1.4rem; font-weight: 800; color: var(--navy);">Authentic Campus Gallery</h3>
         </div>
-        <div class="gal-item" id="gal5">
-          <img src="assets/school_hero.png" alt="Interactive Student Work" loading="lazy" />
-          <div class="gal-overlay"><span>Creative student labs work</span></div>
+        
+        <div class="gallery-grid" id="galleryGrid">
+          <div class="gal-item tall" id="gal1">
+            <img src="assets/vidhyamandhir_campus.jpg" alt="ABS Vidhya Mandhir Campus" loading="lazy" />
+            <div class="gal-overlay"><span>ABS Vidhya Mandhir, Thiruvallur</span></div>
+          </div>
+          <div class="gal-item" id="gal2">
+            <img src="assets/korattur_campus.jpg" alt="ABS Korattur Campus" loading="lazy" />
+            <div class="gal-overlay"><span>ABS Global Smart School, Korattur</span></div>
+          </div>
+          <div class="gal-item" id="gal3">
+            <img src="assets/avadi_campus.jpg" alt="ABS Avadi Campus" loading="lazy" />
+            <div class="gal-overlay"><span>ABS Global Smart School, Avadi</span></div>
+          </div>
+          <div class="gal-item wide" id="gal4">
+            <img src="assets/jnroad_campus.jpg" alt="ABS JN Road Thiruvallur Campus" loading="lazy" />
+            <div class="gal-overlay"><span>ABS Global Smart School, J.N. Road</span></div>
+          </div>
+          <div class="gal-item" id="gal5">
+            <img src="assets/vidhyaalayaa_campus.jpg" alt="ABS Vidhyaalayaa Campus" loading="lazy" />
+            <div class="gal-overlay"><span>ABS Vidhyaalayaa Matric HSS</span></div>
+          </div>
         </div>
       </div>
     </div>
@@ -902,24 +1769,25 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Admissions</h4>
+          <h4>Official Websites</h4>
           <ul>
-            <li><a href="#" onclick="openEnquiry(event)"><i class="fas fa-angle-right"></i> Online Enquiry Form</a></li>
-            <li><a href="#contact"><i class="fas fa-angle-right"></i> Book a Campus Tour</a></li>
-            <li><a href="#programs"><i class="fas fa-angle-right"></i> Admissions Guide</a></li>
-            <li><a href="#programs"><i class="fas fa-angle-right"></i> Fee Structures</a></li>
-            <li><a href="#academics"><i class="fas fa-angle-right"></i> Competitive Exam Coaching</a></li>
+            <li><a href="https://absgroupschools.com" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> absgroupschools.com</a></li>
+            <li><a href="https://absglobal.org" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> absglobal.org (Korattur)</a></li>
+            <li><a href="https://absglobalav.org" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> absglobalav.org (Avadi)</a></li>
+            <li><a href="https://absglobaljn.org" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> absglobaljn.org (JN Road)</a></li>
+            <li><a href="https://absvidhyamandhir.org" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> absvidhyamandhir.org</a></li>
+            <li><a href="https://absvidhyaalayaa.com" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> absvidhyaalayaa.com</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Contact Head Office</h4>
           <div class="footer-contact-item">
             <i class="fas fa-map-marker-alt"></i>
-            <p>No. 59, Anna Salai, SVS Club Complex, Chennai – 600002</p>
+            <p>#59, Anna Salai, SVS Club Complex, Chennai – 600002</p>
           </div>
           <div class="footer-contact-item">
             <i class="fas fa-phone-alt"></i>
-            <p><a href="tel:04428416801">044-28416801</a></p>
+            <p><a href="tel:04428416801">044-28416801</a> / <a href="tel:9600100011">96001 00011</a></p>
           </div>
           <div class="footer-contact-item">
             <i class="fas fa-envelope"></i>
@@ -938,7 +1806,7 @@
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
         <p>&copy; 2026 ABS Group of Schools. All rights reserved.</p>
-        <p>Part of ABS Educational Trust | <a href="https://absgroupschools.com" target="_blank" rel="noopener">absgroupschools.com</a></p>
+        <p>Managed by ABS Educational Trust | Serving Greater Chennai &amp; Thiruvallur Since 2009</p>
       </div>
     </div>
   </footer>
@@ -948,11 +1816,103 @@
     <i class="fas fa-chevron-up"></i>
   </button>
 
-  <!-- WhatsApp Float Link -->
-  <a href="https://wa.me/919600100011?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20admissions%20at%20ABS%20Group%20of%20Schools."
-     class="whatsapp-btn" id="whatsappBtn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-  </a>
+  <!-- ===== POPUP ADVERTISEMENT & ENQUIRY MODAL ===== -->
+  <div class="popup-overlay" id="enquiryPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <div class="popup-box">
+      <button class="popup-close-btn" id="closePopup" aria-label="Close dialog">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="popup-body-split">
+        <!-- Left Side: Official Admissions Advertisement Flyer -->
+        <div class="popup-flyer-col">
+          <img src="assets/abs_admissions_flyer.png" alt="ABS Admissions Open 2026-27" class="popup-flyer-img" />
+          <div class="popup-flyer-badge">
+            <i class="fas fa-bullhorn"></i> Limited Seats Available
+          </div>
+        </div>
+
+        <!-- Right Side: Admission Enquiry Form -->
+        <div class="popup-form-col">
+          <div class="popup-header">
+            <span class="popup-sub-tag"><i class="fas fa-award"></i> Academic Year 2026–27</span>
+            <h3 id="popupTitle">Enroll Your Child at <span class="text-maroon">ABS</span></h3>
+            <p class="popup-lead">Pre KG to Grade IX &amp; XI · World-Class Schooling Experience</p>
+          </div>
+
+          <form id="enquiryForm" novalidate>
+            <div class="form-group-popup">
+              <label for="pName">Student / Parent Name *</label>
+              <div class="input-icon-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="pName" placeholder="Enter full name" required />
+              </div>
+            </div>
+
+            <div class="form-row-popup">
+              <div class="form-group-popup">
+                <label for="pPhone">Phone Number *</label>
+                <div class="input-icon-wrap">
+                  <i class="fas fa-phone-alt"></i>
+                  <input type="tel" id="pPhone" placeholder="10-digit mobile" required />
+                </div>
+              </div>
+              <div class="form-group-popup">
+                <label for="pGrade">Grade Applying *</label>
+                <div class="input-icon-wrap">
+                  <i class="fas fa-graduation-cap"></i>
+                  <select id="pGrade" required>
+                    <option value="">Select Grade</option>
+                    <option>Pre KG / LKG / UKG</option>
+                    <option>Grade I – V (Primary)</option>
+                    <option>Grade VI – VIII (Middle)</option>
+                    <option>Grade IX &amp; X (Secondary)</option>
+                    <option>Grade XI &amp; XII (Higher Secondary)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group-popup">
+              <label for="pCampus">Preferred Campus *</label>
+              <div class="input-icon-wrap">
+                <i class="fas fa-school"></i>
+                <select id="pCampus" required>
+                  <option value="group">ABS Group Hub (Any Campus)</option>
+                  <option value="korattur">ABS Global Smart School, Korattur (CBSE)</option>
+                  <option value="avadi">ABS Global Smart School, Avadi (CBSE)</option>
+                  <option value="jnroad">ABS Global Smart School, J.N. Road (CBSE)</option>
+                  <option value="mandhir">ABS Vidhya Mandhir, Thiruvallur (CBSE)</option>
+                  <option value="vidhyaalayaa">ABS Vidhyaalayaa Matric HSS, Thiruvallur</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="popup-submit-btn" id="enquirySubmit">
+              <i class="fas fa-paper-plane"></i> Submit Admission Enquiry
+            </button>
+          </form>
+
+          <div class="popup-quick-contacts">
+            <span class="pqc-label">Quick Connect:</span>
+            <a href="https://wa.me/919600100011?text=Hello%2C%20I%20am%20interested%20in%20admissions%20at%20ABS%20Group%20of%20Schools" target="_blank" rel="noopener" class="pqc-btn wa">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="tel:9600100011" class="pqc-btn tel">
+              <i class="fas fa-phone-alt"></i> 96001 00011
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Sticky Admissions Open Pill Trigger -->
+  <div class="floating-ad-pill" onclick="openEnquiry(event)" aria-label="Admissions Open 2026-27">
+    <div class="ad-pill-pulse"></div>
+    <i class="fas fa-bullhorn"></i>
+    <span>Admissions Open 2026–27</span>
+  </div>
 
   <script src="script.js"></script>
 </body>

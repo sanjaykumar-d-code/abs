@@ -1,44 +1,82 @@
 /* ============================================================
    ABS GROUP OF SCHOOLS — UNIFIED MULTI-CAMPUS CONTROLLER
+   Authentic Data Gathered from:
+   - absgroupschools.com (Group Trust & Head Office)
+   - absglobal.org (Korattur Campus - CBSE 1931489)
+   - absglobalav.org (Avadi Campus - CBSE 1931580)
+   - absglobaljn.org (J.N. Road Thiruvallur Campus - CBSE 1931689)
+   - absvidhyamandhir.org (Vidhya Mandhir Thiruvallur - CBSE 1930290)
+   - absvidhyaalayaa.com (Vidhyaalayaa Matric Hr. Sec. School - State Board)
    ============================================================ */
 
-// Campus-specific database
+// Campus-specific database containing authentic details from each official domain
 const CAMPUS_DATA = {
   group: {
     id: "group",
     shortName: "ABS Group",
     fullName: "ABS Group of Schools",
     tagline: "Nurturing Excellence, Virtue and Talent Since 2009",
-    affiliation: "Accredited Management Office",
+    motto: "Nurturing Excellence, Virtue and Talent",
+    affiliation: "Accredited Management Office (Est. 2009)",
+    affiliationBadge: "Accredited Trust Office",
+    schoolCode: "Trust Administration",
     logoEmblem: "ABS",
-    address: "No. 59, Anna Salai, SVS Club Complex (Next to Devi Theatre), Chennai – 600002",
-    phones: ["044-28416801", "96001 00011"],
+    websiteUrl: "https://absgroupschools.com",
+    address: "#59, Anna Salai, SVS Club Complex (Next to Devi Theatre), Chennai – 600002",
+    phones: ["044-28416801", "+91 96001 00011"],
     emails: ["info@absgroupschools.com"],
     mapUrl: "https://maps.google.com/maps?q=Devi%20Theatre%20Chennai&t=&z=14&ie=UTF8&iwloc=&output=embed",
-    stats: { years: 15, pass: 100, students: 6500, faculty: 350, books: 45000 },
+    stats: { years: 16, pass: 100, students: 3200, faculty: 220, books: 45000 },
+    principal: {
+      name: "Dr. S. Subramanian",
+      role: "Founder & Chairman",
+      qual: "M.B.B.S., D.C.H., Ph.D.",
+      director: "ABS Educational Trust Board of Management",
+      email: "info@absgroupschools.com",
+      phone: "044-28416801",
+      message: "At ABS, our relentless endeavour is to blend moral grounding, scientific rigor, and individual mentorship so that every child flourishes into a confident, compassionate global citizen."
+    },
+    timings: {
+      kg: "8:45 AM – 12:30 PM",
+      regular: "8:30 AM – 4:00 PM",
+      office: "9:00 AM – 5:30 PM",
+      visiting: "9:00 AM – 4:00 PM (Prior Appointment)"
+    },
     aboutTitle: "ABS Group of Schools",
-    aboutSubtitle: "Shaping Leaders of Tomorrow Across 5 Campuses",
-    aboutText1: "ABS Group of Schools is a leading educational trust in Chennai and Thiruvallur, managing premier institutions designed to deliver high-quality CBSE and Matriculation curricula. Established in 2009, we have spent over 15 years developing academic brilliance and character in our students.",
-    aboutText2: "Our group represents a combination of academic rigor, technological training (including smart classrooms and robotics labs), state-of-the-art sports facilities, and professional entrance coaching (IIT-JEE & NEET) to ensure absolute preparedness for future endeavors.",
-    aboutImg: "assets/school_hero_professional.png",
+    aboutSubtitle: "Transforming Children into Leaders of Tomorrow",
+    aboutText1: "In 2009, ABS opened a new chapter in education. What began as an expression of gratitude to the hometown of Thiruvallur has grown into a premier educational group managing 5 acclaimed institutions across Greater Chennai and Thiruvallur with 3,000+ students, including 4 CBSE-affiliated institutions and 1 recognized Tamil Nadu Matriculation Higher Secondary School.",
+    aboutText2: "Our group combines academic brilliance, interactive digital smart classrooms, custom STEM/Robotics labs, sprawling sports arenas, and structured school-hours coaching for NEET and IIT-JEE to ensure students excel in higher education and life.",
+    aboutImg: "assets/vidhyamandhir_campus.jpg",
     slides: [
       {
-        bg: "assets/school_hero_professional.png",
-        badge: "ABS Group of Schools",
+        bg: "assets/vidhyamandhir_campus.jpg",
+        badge: "ABS Group of Schools · Celebrating 17 Years",
         title: "Nurturing Excellence<br /><span>Virtue & Talent</span>",
-        desc: "Welcome to ABS Group of Schools. Five premier campuses in Greater Chennai & Thiruvallur shaping the leaders of tomorrow."
+        desc: "5 premier campuses across Greater Chennai & Thiruvallur shaping 5,000+ future leaders under CBSE & Tamil Nadu Matriculation boards."
       },
       {
-        bg: "assets/school_hero.png",
-        badge: "Modern Infrastructure",
-        title: "Digital Integration &<br /><span>Integrated Coaching</span>",
-        desc: "From smart classrooms to custom robotics training, math/science labs, and focused NEET/JEE prep, ABS sets the benchmark."
+        bg: "assets/korattur_campus.jpg",
+        badge: "Digital Smart Infrastructure",
+        title: "ABS Global Smart School<br /><span>Korattur Campus</span>",
+        desc: "From smart interactive displays to custom robotics labs, specialized science facilities, and school-hour entrance coaching."
       },
       {
-        bg: "assets/students_sports.png",
-        badge: "Holistic Development",
-        title: "Beyond Classrooms —<br /><span>Sports, Arts & Values</span>",
-        desc: "Karate, Yoga, Music, Dance, Abacus, and Athletics are integral parts of the balanced student life at ABS schools."
+        bg: "assets/avadi_campus.jpg",
+        badge: "Lush Eco-Friendly Campus",
+        title: "ABS Global Smart School<br /><span>Avadi Campus</span>",
+        desc: "Nestled in Mango Gardens with athletic training, robotics laboratories, and integrated competitive prep."
+      },
+      {
+        bg: "assets/jnroad_campus.jpg",
+        badge: "Town-Center CBSE Excellence",
+        title: "ABS Global Smart School<br /><span>Thiruvallur J.N. Road</span>",
+        desc: "Centrally located opposite Municipal Office, delivering individual mentoring and digital classroom education."
+      },
+      {
+        bg: "assets/vidhyaalayaa_campus.jpg",
+        badge: "Tamil Nadu State Board Laurels",
+        title: "ABS Vidhyaalayaa<br /><span>Matriculation Higher Secondary</span>",
+        desc: "17+ years of unbroken district board ranks with comprehensive sports, arts, and character formation."
       }
     ]
   },
@@ -46,31 +84,51 @@ const CAMPUS_DATA = {
     id: "korattur",
     shortName: "ABS Korattur",
     fullName: "ABS Global Smart School, Korattur",
-    tagline: "CBSE Affiliated · Affiliation No. 1931489",
-    affiliation: "CBSE Affiliation No. 1931489",
+    tagline: "CBSE Affiliated · Affiliation No. 1931489 · School Code: 56501",
+    motto: "Educate, Enlighten, Excel",
+    affiliation: "CBSE Affiliation No. 1931489 (Code: 56501)",
+    affiliationBadge: "CBSE Affil No. 1931489",
+    schoolCode: "56501",
     logoEmblem: "KOR",
+    websiteUrl: "https://absglobal.org",
+    mandatoryUrl: "https://absglobal.org/mandatory.html",
     address: "No. 9, Sriramulu Nagar, Dr. YSR Street, Korattur, Chennai – 600076",
-    phones: ["96001 00011", "96001 00033"],
+    phones: ["+91 96001 00011", "+91 96001 00033"],
     emails: ["info@absglobal.org", "ktadmin@absglobal.org"],
     mapUrl: "https://maps.google.com/maps?q=ABS%20Global%20Smart%20School%20Korattur&t=&z=14&ie=UTF8&iwloc=&output=embed",
-    stats: { years: 15, pass: 100, students: 1800, faculty: 90, books: 15000 },
+    stats: { years: 16, pass: 100, students: 1100, faculty: 65, books: 12000 },
+    principal: {
+      name: "Mrs. Gowri Dinesh",
+      role: "Principal",
+      qual: "M.Sc., M.Ed., M.Phil.",
+      director: "Academic Mentorship Council",
+      email: "info@absglobal.org",
+      phone: "+91 96001 00011",
+      message: "At Korattur, we cultivate independent thinking, academic prowess, and ethical integrity through interactive smart digiboards, hands-on robotics labs, and integrated NEET/JEE coaching."
+    },
+    timings: {
+      kg: "8:45 AM – 12:30 PM",
+      regular: "8:30 AM – 3:45 PM",
+      office: "8:30 AM – 4:30 PM",
+      visiting: "2:00 PM – 3:30 PM (Prior Appointment)"
+    },
     aboutTitle: "ABS Global Smart School, Korattur",
-    aboutSubtitle: "Flagship CBSE Campus in Korattur, Chennai",
-    aboutText1: "ABS Global Smart School Korattur is the flagship CBSE campus of the ABS Group. Operating since 2009, we have established ourselves as a premier center of learning for students from Class I to XII.",
-    aboutText2: "Equipped with interactive smart classroom technologies, fully loaded Physics, Chemistry, Biology, and Computer science labs, and advanced coaching, we prepare students for board examinations and competitive gateways.",
-    aboutImg: "assets/school_hero.png",
+    aboutSubtitle: "Flagship CBSE Campus in Korattur, Chennai (Est. 2009)",
+    aboutText1: "ABS Global Smart School Korattur is the premier flagship CBSE institution of the ABS Group. Operating since 2009, we deliver world-class schooling from Pre-KG through Class XII with modern digital tools, highly qualified educators, and an inspiring academic culture.",
+    aboutText2: "Equipped with high-definition smart classrooms, fully equipped Physics, Chemistry, Biology, and Computer Science laboratories, and integrated NEET/IIT-JEE prep, our students consistently achieve 100% board passes and top ranks.",
+    aboutImg: "assets/korattur_campus.jpg",
     slides: [
       {
-        bg: "https://absglobal.org/assets/images/banner/banner1.jpg",
-        badge: "CBSE Affiliation No. 1931489",
+        bg: "assets/korattur_campus.jpg",
+        badge: "CBSE Affiliation No. 1931489 · Code 56501",
         title: "ABS Global Smart School<br /><span>Korattur Campus</span>",
-        desc: "Providing world-class CBSE education, smart digital assets, and high-quality coaching for competitive exams since 2009."
+        desc: "Flagship CBSE campus in Korattur offering interactive digital smart classrooms and integrated competitive exam coaching since 2009."
       },
       {
-        bg: "https://absglobal.org/assets/images/smart.JPG",
-        badge: "Smart Classrooms",
-        title: "Technology-Driven<br /><span>Classroom Learning</span>",
-        desc: "Digital interactive boards, 3D animated content, and web tools make complex lessons easy to absorb and remember."
+        bg: "assets/vidhyamandhir_campus.jpg",
+        badge: "ABS Group of Schools",
+        title: "Comprehensive Learning &<br /><span>Holistic Growth</span>",
+        desc: "Interactive smart classrooms, STEM facilities, robotics labs, and integrated entrance exam guidance."
       }
     ]
   },
@@ -78,31 +136,51 @@ const CAMPUS_DATA = {
     id: "avadi",
     shortName: "ABS Avadi",
     fullName: "ABS Global Smart School, Avadi",
-    tagline: "CBSE Affiliated · Affiliation No. 1931580",
-    affiliation: "CBSE Affiliation No. 1931580",
+    tagline: "CBSE Affiliated · Affiliation No. 1931580 · School Code: 56598",
+    motto: "Educate, Enlighten, Excel",
+    affiliation: "CBSE Affiliation No. 1931580 (Code: 56598)",
+    affiliationBadge: "CBSE Affil No. 1931580",
+    schoolCode: "56598",
     logoEmblem: "AVD",
+    websiteUrl: "https://absglobalav.org",
+    mandatoryUrl: "https://absglobalav.org",
     address: "Mango Garden, Tonekala Camp Road, Annanur, Avadi, Chennai – 600109",
-    phones: ["96000 44447", "96001 00055"],
-    emails: ["principalav@absgroupschools.com", "coordinatorav@absgroupschools.com"],
+    phones: ["+91 96000 44447", "+91 96001 00055"],
+    emails: ["coordinatorav@absgroupschools.com", "principalav@absgroupschools.com"],
     mapUrl: "https://maps.google.com/maps?q=ABS%20Global%20Smart%20School%20Avadi&t=&z=14&ie=UTF8&iwloc=&output=embed",
-    stats: { years: 8, pass: 100, students: 1400, faculty: 75, books: 12000 },
+    stats: { years: 9, pass: 100, students: 850, faculty: 50, books: 9500 },
+    principal: {
+      name: "Ms. S. Deivanai",
+      role: "Principal",
+      qual: "M.Sc., B.Ed.",
+      director: "Dr. C. Satish (Director General of Academics, DAV Gopalapuram former Principal)",
+      email: "principalav@absgroupschools.com",
+      phone: "+91 96000 44447",
+      message: "Nestled in our lush 5-acre Mango Gardens eco-campus, we empower students through athletic excellence, advanced robotics labs, CLOBAS parent integration, and specialized entrance coaching."
+    },
+    timings: {
+      kg: "8:45 AM – 12:30 PM",
+      regular: "8:30 AM – 3:45 PM (Coaching till 5:00 PM)",
+      office: "8:00 AM – 4:00 PM",
+      visiting: "2:30 PM – 4:00 PM (Prior Appointment)"
+    },
     aboutTitle: "ABS Global Smart School, Avadi",
-    aboutSubtitle: "Empowering Minds in Annanur, Avadi",
-    aboutText1: "ABS Global Smart School Avadi campus caters to the growing educational needs of the Avadi and Annanur regions. With our lush green, safe campus, children find a peaceful and highly productive environment.",
-    aboutText2: "Our Avadi branch features outstanding sports facilities, a digital curriculum structure, custom robotics labs, and integrated school hours training program for JEE/NEET exams.",
-    aboutImg: "assets/smart_classroom.png",
+    aboutSubtitle: "Lush Eco-Friendly Campus at Mango Gardens, Annanur",
+    aboutText1: "Nestled in the lush natural sanctuary of Mango Gardens, Tonekala Camp Road in Annanur, ABS Global Smart School Avadi provides a serene, eco-conscious haven for experiential and rigorous CBSE learning.",
+    aboutText2: "Our Avadi campus offers advanced sports training, robotics laboratories, digital interactive classrooms, parent updates via the CLOBAS app, and integrated school-hours study guidance for national entrance exams under the academic guidance of Dr. C. Satish.",
+    aboutImg: "assets/avadi_campus.jpg",
     slides: [
       {
-        bg: "assets/smart_classroom.png",
-        badge: "CBSE Affiliation No. 1931580",
+        bg: "assets/avadi_campus.jpg",
+        badge: "CBSE Affiliation No. 1931580 · Code 56598",
         title: "ABS Global Smart School<br /><span>Avadi Campus</span>",
-        desc: "Combining natural settings with advanced smart-tech education at our Mango Garden, Annanur campus."
+        desc: "Lush green Mango Gardens campus in Annanur, Avadi providing holistic education with modern technology and athletic excellence."
       },
       {
-        bg: "assets/school_hero_professional.png",
+        bg: "assets/vidhyamandhir_campus.jpg",
         badge: "Co-curricular Excellence",
-        title: "Developing Sports,<br /><span>Skills & Talents</span>",
-        desc: "Equipping children with athletic coaching, music clubs, yoga, and abacus to build self-reliance and focus."
+        title: "Developing Sports,<br /><span>Robotics & Life Skills</span>",
+        desc: "Combining martial arts, music, yoga, athletics, and robotics with rigorous academic mentoring."
       }
     ]
   },
@@ -110,25 +188,45 @@ const CAMPUS_DATA = {
     id: "jnroad",
     shortName: "ABS Thiruvallur JN",
     fullName: "ABS Global Smart School, J.N. Road",
-    tagline: "CBSE Affiliated · Affiliation No. 1931689",
-    affiliation: "CBSE Affiliation No. 1931689",
+    tagline: "CBSE Affiliated · Affiliation No. 1931689 · School Code: 56641",
+    motto: "Educate, Enlighten, Excel",
+    affiliation: "CBSE Affiliation No. 1931689 (Code: 56641)",
+    affiliationBadge: "CBSE Affil No. 1931689",
+    schoolCode: "56641",
     logoEmblem: "TJN",
-    address: "16, JN Road, VM Nagar, Thiruvallur – 602001 (Opposite to Municipal Office)",
-    phones: ["95000 63055", "95000 58400"],
+    websiteUrl: "https://absglobaljn.org",
+    mandatoryUrl: "https://absglobaljn.org/mandatory.php",
+    address: "16, JN Road, VM Nagar, Thiruvallur – 602001 (Opposite Municipal Office)",
+    phones: ["+91 95000 63055", "+91 95000 58400"],
     emails: ["admissionsjn@absgroupschools.com"],
     mapUrl: "https://maps.google.com/maps?q=ABS%20Global%20Smart%20School%20Thiruvallur&t=&z=14&ie=UTF8&iwloc=&output=embed",
-    stats: { years: 6, pass: 100, students: 1100, faculty: 60, books: 9000 },
+    stats: { years: 7, pass: 100, students: 650, faculty: 40, books: 7000 },
+    principal: {
+      name: "Mrs. K. Gayathri Kannan",
+      role: "Principal",
+      qual: "M.A., B.Ed.",
+      director: "Mrs. Vandana Sharma (Academic Director)",
+      email: "admissionsjn@absgroupschools.com",
+      phone: "+91 95000 63055",
+      message: "Centrally located in Thiruvallur town opposite Municipal Office, our focus is individualized academic mentoring, smart digiboard teaching, and building top-scoring board performers."
+    },
+    timings: {
+      kg: "8:45 AM – 12:45 PM",
+      regular: "8:45 AM – 4:00 PM",
+      office: "8:30 AM – 4:30 PM",
+      visiting: "2:00 PM – 3:30 PM (Prior Appointment)"
+    },
     aboutTitle: "ABS Global Smart School, J.N. Road",
-    aboutSubtitle: "Premier CBSE Center at Thiruvallur Junction",
-    aboutText1: "ABS Global Smart School J.N. Road brings high-standard CBSE schooling directly into the heart of Thiruvallur town. Our central location enables convenient commuting while maintaining a quiet, highly focused learning atmosphere.",
-    aboutText2: "Our JN Road campus features smart boards, well-established physics, chemistry and math labs, and structured mentoring systems to help children achieve district top-ranks.",
-    aboutImg: "assets/school_hero_professional.png",
+    aboutSubtitle: "Premier CBSE Center in Heart of Thiruvallur Town",
+    aboutText1: "Conveniently situated right opposite the Municipal Office on J.N. Road in Thiruvallur town, this campus brings state-of-the-art CBSE education within easy reach of families across the district.",
+    aboutText2: "With dedicated faculty, smart digital classrooms, active science and computer labs, and individualized mentoring, ABS J.N. Road consistently prepares students to secure top board examination scores.",
+    aboutImg: "assets/jnroad_campus.jpg",
     slides: [
       {
-        bg: "assets/school_hero.png",
-        badge: "CBSE Affiliation No. 1931689",
+        bg: "assets/jnroad_campus.jpg",
+        badge: "CBSE Affiliation No. 1931689 · Code 56641",
         title: "ABS Global Smart School<br /><span>Thiruvallur J.N. Road</span>",
-        desc: "A highly accessible, high-performance CBSE campus located in central Thiruvallur, nurturing local leaders."
+        desc: "Centrally located opposite the Municipal Office in Thiruvallur town, delivering excellence in CBSE education and individual mentoring."
       }
     ]
   },
@@ -136,25 +234,45 @@ const CAMPUS_DATA = {
     id: "mandhir",
     shortName: "ABS Vidhya Mandhir",
     fullName: "ABS Vidhya Mandhir, Thiruvallur",
-    tagline: "CBSE Affiliated · Affiliation No. 1930290",
-    affiliation: "CBSE Affiliation No. 1930290",
+    tagline: "CBSE Affiliated · Affiliation No. 1930290 · School Code: 55227",
+    motto: "Knowledge is Power",
+    affiliation: "CBSE Affiliation No. 1930290 (Code: 55227)",
+    affiliationBadge: "CBSE Affil No. 1930290",
+    schoolCode: "55227",
     logoEmblem: "AVM",
-    address: "Thalakancherry Road, Iveli Agaram, Thiruvallur – 602021",
-    phones: ["96000 47651", "96000 48361"],
+    websiteUrl: "https://absvidhyamandhir.org",
+    mandatoryUrl: "https://absvidhyamandhir.org",
+    address: "Thalakanchery Road, Iveli Agaram, Thiruvallur – 602021, Tamil Nadu",
+    phones: ["+91 96000 47651", "+91 96000 48361"],
     emails: ["principal@absvidhyamandhir.org"],
-    mapUrl: "https://maps.google.com/maps?q=ABS%20Vidhya%20Mandhir%20Thiruvallur&t=&z=14&ie=UTF8&iwloc=&output=embed",
-    stats: { years: 12, pass: 100, students: 2000, faculty: 110, books: 18000 },
+    mapUrl: "https://maps.google.com/maps?q=ABS%20Vidya%20Mandhir%20Thiruvallur&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    stats: { years: 15, pass: 100, students: 1200, faculty: 75, books: 15000 },
+    principal: {
+      name: "Mrs. Preetha K.B. Menon",
+      role: "Principal",
+      qual: "M.A., M.Ed.",
+      director: "Mrs. Vandana Sharma (Academic Director)",
+      email: "principal@absvidhyamandhir.org",
+      phone: "+91 96000 47651",
+      message: "'Knowledge is Power'. We provide expansive grounds, an in-house RO mineral water treatment plant, a 15,000+ volume library, and holistic character formation steeped in ethical Indian values."
+    },
+    timings: {
+      kg: "8:45 AM – 12:30 PM",
+      regular: "8:40 AM – 4:10 PM",
+      office: "8:30 AM – 4:30 PM",
+      visiting: "2:00 PM – 3:30 PM (Prior Appointment)"
+    },
     aboutTitle: "ABS Vidhya Mandhir, Thiruvallur",
-    aboutSubtitle: "CBSE Academic Hub in Iveli Agaram",
-    aboutText1: "ABS Vidhya Mandhir is an prestigious CBSE school in Thiruvallur, offering holistic educational guidance for over 12 years. We specialize in high-grade academic coaching combined with ethical development.",
-    aboutText2: "Students at Vidhya Mandhir benefit from state-of-the-art infrastructure, advanced robotics systems, expansive sport grounds, and integrated preparation for national-level IIT and medical entrance exams.",
-    aboutImg: "assets/school_hero.png",
+    aboutSubtitle: "CBSE Center of Excellence at Iveli Agaram",
+    aboutText1: "ABS Vidhya Mandhir operates on the sacred principle that 'Knowledge is Power' — wisdom and truth dispel the darkness of ignorance. Operating with CBSE affiliation 1930290, we nurture constructive, ethical, and patriotic global citizens.",
+    aboutText2: "Spread across expansive grounds with a dedicated RO water plant, grand library, advanced composite science laboratories, athletics tracks, and integrated NEET/IIT-JEE coaching, Vidhya Mandhir stands as an academic powerhouse in Thiruvallur.",
+    aboutImg: "assets/vidhyamandhir_campus.jpg",
     slides: [
       {
-        bg: "https://absgroupschools.com/images/about/about1.jpg",
-        badge: "CBSE Affiliation No. 1930290",
+        bg: "assets/vidhyamandhir_campus.jpg",
+        badge: "CBSE Affiliation No. 1930290 · Code 55227",
         title: "ABS Vidhya Mandhir<br /><span>Thiruvallur Campus</span>",
-        desc: "Providing a nurturing, high-tech, and disciplined learning environment at Thalakancherry Road, Thiruvallur."
+        desc: "Flagship CBSE campus at Thalakanchery Road, Iveli Agaram, fostering wisdom, character, and scholastic eminence."
       }
     ]
   },
@@ -162,29 +280,81 @@ const CAMPUS_DATA = {
     id: "vidhyaalayaa",
     shortName: "ABS Vidhyaalayaa",
     fullName: "ABS Vidhyaalayaa Matric Hr. Sec. School",
-    tagline: "Recognised by Govt. of Tamil Nadu · Matric Board",
-    affiliation: "Recognised by Govt. of Tamil Nadu",
+    tagline: "Recognised by Govt. of Tamil Nadu · Matriculation Board",
+    motto: "Focus is Success",
+    affiliation: "Recognised by Govt. of Tamil Nadu (Matriculation Board)",
+    affiliationBadge: "Govt. of Tamil Nadu Recognized",
+    schoolCode: "TN-Matric-HSS",
     logoEmblem: "AVS",
-    address: "Thalakanchery Road, Iveli Agaram, Thiruvallur – 602021",
-    phones: ["99400 62555", "96000 47651"],
-    emails: ["principalmatric@absgroupschools.com"],
+    websiteUrl: "https://absvidhyaalayaa.com",
+    mandatoryUrl: "https://absvidhyaalayaa.com",
+    address: "Thalakanchery Road, Iveli Agaram, Thiruvallur – 602021, Tamil Nadu",
+    phones: ["+91 99400 62555", "+91 78679 41188"],
+    emails: ["principal@absvidhyaalayaa.com"],
     mapUrl: "https://maps.google.com/maps?q=ABS%20Vidhyaalayaa%20Thiruvallur&t=&z=14&ie=UTF8&iwloc=&output=embed",
-    stats: { years: 16, pass: 100, students: 2500, faculty: 130, books: 22000 },
+    stats: { years: 17, pass: 100, students: 1400, faculty: 85, books: 16000 },
+    principal: {
+      name: "Mrs. Rathnabai R",
+      role: "Principal",
+      qual: "M.Sc., M.Ed., M.Phil.",
+      director: "Mr. S. Sundaramurthy (Academic Director)",
+      email: "principal@absvidhyaalayaa.com",
+      phone: "+91 99400 62555",
+      message: "Guided by 'Focus is Success', we celebrate over 16 years of unbroken district board ranks. With Road Safety Patrol, Scouts, and Vedic Math, we mold balanced, high-achieving leaders."
+    },
+    timings: {
+      kg: "8:45 AM – 12:30 PM",
+      regular: "8:45 AM – 4:15 PM",
+      office: "8:30 AM – 4:30 PM",
+      visiting: "2:00 PM – 4:00 PM (Prior Appointment)"
+    },
     aboutTitle: "ABS Vidhyaalayaa Matric School",
-    aboutSubtitle: "15+ Years of Board Exam Success",
-    aboutText1: "ABS Vidhyaalayaa Matriculation Higher Secondary School is a household name in Thiruvallur. Since our inception, we have consistently secured top board-exam ranks in Tamil Nadu matriculation curricula.",
-    aboutText2: "Featuring rigorous study systems, custom computer classes, and a wide array of activities including Road Safety Patrol, Scouts & Guides, and martial arts, we prepare students for outstanding higher-education transitions.",
-    aboutImg: "assets/students_sports.png",
+    aboutSubtitle: "Over 16 Years of Consecutive Board Examination Laurels",
+    aboutText1: "Guided by our motto 'Focus is Success', ABS Vidhyaalayaa Matriculation Higher Secondary School is a revered educational landmark in Thiruvallur. We have consistently produced district toppers in Tamil Nadu Class X and Class XII Board Examinations.",
+    aboutText2: "With disciplined classroom routines, modern computer laboratories, active Road Safety Patrol (RSP), Scouts & Guides, martial arts, and fleet transport coverage, we transform students into high-achieving, upright citizens.",
+    aboutImg: "assets/vidhyaalayaa_campus.jpg",
     slides: [
       {
-        bg: "assets/students_sports.png",
-        badge: "Recognised by Govt. of Tamil Nadu",
+        bg: "assets/vidhyaalayaa_campus.jpg",
+        badge: "Govt. of Tamil Nadu Recognized",
         title: "ABS Vidhyaalayaa<br /><span>Matriculation Campus</span>",
-        desc: "Thiruvallur's top matric school, producing consecutive district toppers and offering 100% higher secondary pass rates."
+        desc: "Thiruvallur's premier Matriculation Higher Secondary School producing consecutive district top ranks and 100% board passes."
       }
     ]
   }
 };
+
+// Trust Leadership Team data from absgroupschools.com
+const TRUST_LEADERSHIP = [
+  {
+    name: "Dr. S. Subramanian",
+    role: "Founder & Chairman",
+    qualification: "M.B.B.S., D.C.H., Ph.D.",
+    bio: "Visionary founder who established ABS Group of Schools in 2009 to provide world-class, value-based education starting from his hometown of Thiruvallur.",
+    icon: "fa-user-tie"
+  },
+  {
+    name: "Dr. Prema Subramanian",
+    role: "Treasurer",
+    qualification: "M.B.B.S., D.G.O.",
+    bio: "Guiding institutional health, safety protocols, student wellness, and prudent financial governance across all trust schools.",
+    icon: "fa-hand-holding-heart"
+  },
+  {
+    name: "Dr. S. Sakthi Balasundaram",
+    role: "Secretary",
+    qualification: "M.S., M.Ch.",
+    bio: "Spearheading modern digital educational infrastructure, integrated STEM & medical coaching, and campus expansions.",
+    icon: "fa-chart-line"
+  },
+  {
+    name: "CA M.S. Tholkappian",
+    role: "Trustee",
+    qualification: "FCA, DISA",
+    bio: "Overseeing trust auditing, ethical standards, financial probity, and continuous institutional growth across all campuses.",
+    icon: "fa-balance-scale"
+  }
+];
 
 // State variables
 let activeCampus = "group";
@@ -196,7 +366,7 @@ let sliderTimer = null;
 // ============================================================
 // CAMPUS SWITCHER CONTROLLER
 // ============================================================
-function switchCampus(campusId) {
+function switchCampus(campusId, scrollToTop = false) {
   if (!CAMPUS_DATA[campusId]) return;
   activeCampus = campusId;
 
@@ -208,8 +378,8 @@ function switchCampus(campusId) {
 
   const data = CAMPUS_DATA[campusId];
 
-  // Update document title & favicon meta (optionally)
-  document.title = data.fullName + " — ABS Group of Schools";
+  // Update document title
+  document.title = `${data.fullName} — ABS Group of Schools`;
 
   // Update brand header
   const emblem = document.querySelector('.logo-emblem');
@@ -221,10 +391,23 @@ function switchCampus(campusId) {
   const logoTagline = document.querySelector('.logo-tagline');
   if (logoTagline) logoTagline.textContent = data.tagline;
 
+  // Update Motto Pill
+  const mottoBadge = document.getElementById('campusMottoBadge');
+  if (mottoBadge) {
+    mottoBadge.innerHTML = `<i class="fas fa-quote-left"></i> Motto: <strong>${data.motto}</strong>`;
+  }
+
+  // Update external link buttons
+  const extLinkBtn = document.getElementById('campusExternalLinkBtn');
+  if (extLinkBtn) {
+    extLinkBtn.href = data.websiteUrl;
+    extLinkBtn.innerHTML = `<i class="fas fa-external-link-alt"></i> Visit Official Site (${data.shortName})`;
+  }
+
   // Update Topbar and footer affiliations
   const affilTexts = document.querySelectorAll('.affil-text');
   affilTexts.forEach(el => {
-    el.innerHTML = `<i class="fas fa-certificate"></i> ${data.affiliation}`;
+    el.innerHTML = `<i class="fas fa-certificate"></i> ${data.affiliationBadge || data.affiliation}`;
   });
 
   const footerCbseBadge = document.querySelector('.footer-cbse-badge-text');
@@ -243,7 +426,8 @@ function switchCampus(campusId) {
   }
   const topbarAddress = document.querySelector('.topbar-address');
   if (topbarAddress) {
-    topbarAddress.innerHTML = `<i class="fas fa-map-marker-alt"></i> ` + data.address.split(',')[0] + ', Chennai';
+    const shortAddr = data.address.split(',')[0] + ', ' + (data.address.includes('Thiruvallur') ? 'Thiruvallur' : 'Chennai');
+    topbarAddress.innerHTML = `<i class="fas fa-map-marker-alt"></i> ` + shortAddr;
   }
 
   // Update About Section content
@@ -266,7 +450,7 @@ function switchCampus(campusId) {
     aboutYearsBadge.textContent = data.stats.years + "+";
   }
 
-  // Re-run stats counters observers or set targets
+  // Update counters with new campus data
   const counterElements = document.querySelectorAll('.counter');
   counterElements.forEach(el => {
     el.dataset.counted = '';
@@ -277,7 +461,6 @@ function switchCampus(campusId) {
     if (el.classList.contains('count-books')) el.dataset.target = data.stats.books;
     el.textContent = "0";
   });
-  // Trigger immediate animation trigger for visible counters
   triggerCounterVisibilityCheck();
 
   // Update Contact Info Section Card details
@@ -305,18 +488,17 @@ function switchCampus(campusId) {
   const formCampusSelect = document.getElementById('pCampus');
   if (formCampusSelect) formCampusSelect.value = campusId;
 
-  // Toggle dynamic display of "Campuses landing grid"
-  // If in Group Hub mode, show campus hub grid. If in specific school mode, hide it or show simple links.
-  const campusGridSection = document.getElementById('campusGridSection');
-  if (campusGridSection) {
+  // Toggle Campus Selection Grid (visible only on Group Hub)
+  const campusGrid = document.getElementById('campusGridSection');
+  if (campusGrid) {
     if (campusId === 'group') {
-      campusGridSection.style.display = 'block';
+      campusGrid.style.display = 'block';
     } else {
-      campusGridSection.style.display = 'none';
+      campusGrid.style.display = 'none';
     }
   }
 
-  // Update footer copyright and logos
+  // Update footer copyright and brand title
   const footerBrandTitle = document.querySelector('.footer-brand-title');
   if (footerBrandTitle) footerBrandTitle.textContent = data.fullName;
 
@@ -327,17 +509,19 @@ function switchCampus(campusId) {
 
   // Update Hero Slider content
   updateHeroSlider(data.slides);
-  
+
   // Smooth scroll up when campus changes to show the updated slide headers
-  // Only scroll if switched from UI (avoid on startup)
-  if (arguments.length > 1 && arguments[1] === true) {
+  if (scrollToTop === true) {
     const headerOffset = 100;
-    const elementPosition = document.getElementById('home').getBoundingClientRect().top;
-    const offsetPosition = elementPosition + window.scrollY - headerOffset;
-    window.scrollTo({
-      top: offsetPosition,
-      behavior: "smooth"
-    });
+    const heroEl = document.getElementById('home');
+    if (heroEl) {
+      const elementPosition = heroEl.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.scrollY - headerOffset;
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: "smooth"
+      });
+    }
   }
 }
 
@@ -451,12 +635,36 @@ document.getElementById('sliderPrev').addEventListener('click', () => {
 // ============================================================
 function openEnquiry(e) {
   if (e) e.preventDefault();
+  const campusSelect = document.getElementById('pCampus');
+  if (campusSelect && activeCampus && CAMPUS_DATA[activeCampus]) {
+    campusSelect.value = activeCampus;
+  }
   document.getElementById('enquiryPopup').classList.add('open');
   document.body.style.overflow = 'hidden';
 }
 function closeEnquiry() {
   document.getElementById('enquiryPopup').classList.remove('open');
   document.body.style.overflow = '';
+}
+
+// Toggle between fast form and Zoho public form
+function togglePopupTab(tabName) {
+  const quickView = document.getElementById('popupQuickView');
+  const zohoView = document.getElementById('popupZohoView');
+  const tabQuick = document.getElementById('tabQuickForm');
+  const tabZoho = document.getElementById('tabZohoForm');
+
+  if (tabName === 'zoho') {
+    if (quickView) quickView.style.display = 'none';
+    if (zohoView) zohoView.style.display = 'block';
+    if (tabQuick) tabQuick.classList.remove('active');
+    if (tabZoho) tabZoho.classList.add('active');
+  } else {
+    if (quickView) quickView.style.display = 'block';
+    if (zohoView) zohoView.style.display = 'none';
+    if (tabQuick) tabQuick.classList.add('active');
+    if (tabZoho) tabZoho.classList.remove('active');
+  }
 }
 
 document.getElementById('closePopup').addEventListener('click', closeEnquiry);
@@ -565,7 +773,7 @@ hamburger.addEventListener('click', () => {
 // Dropdown toggle on mobile
 document.querySelectorAll('.nav-dropdown > .nav-item').forEach(item => {
   item.addEventListener('click', function (e) {
-    if (window.innerWidth <= 900) {
+    if (window.innerWidth <= 1120) {
       e.preventDefault();
       this.closest('.nav-dropdown').classList.toggle('open');
     }
@@ -651,65 +859,6 @@ document.querySelectorAll(
 });
 
 
-// ============================================================
-// TESTIMONIAL SLIDER
-// ============================================================
-let testiCurrent = 0;
-const testiTrack = document.getElementById('testiTrack');
-const testiDotsWrap = document.getElementById('testiDots');
-
-function getVisibleTesti() {
-  return window.innerWidth < 640 ? 1 : 2;
-}
-
-function initTesti() {
-  if (!testiTrack) return;
-  const cards   = testiTrack.querySelectorAll('.testi-card');
-  const visible = getVisibleTesti();
-  const max     = cards.length - visible;
-  testiDotsWrap.innerHTML = '';
-  for (let i = 0; i <= max; i++) {
-    const d = document.createElement('span');
-    d.className = 'tdot' + (i === 0 ? ' active' : '');
-    d.addEventListener('click', () => goTesti(i));
-    testiDotsWrap.appendChild(d);
-  }
-}
-
-function goTesti(index) {
-  if (!testiTrack) return;
-  const cards   = testiTrack.querySelectorAll('.testi-card');
-  const visible = getVisibleTesti();
-  const max     = cards.length - visible;
-  testiCurrent  = Math.max(0, Math.min(index, max));
-  const w       = cards[0].offsetWidth + 24;
-  testiTrack.style.transform = `translateX(-${testiCurrent * w}px)`;
-  testiDotsWrap.querySelectorAll('.tdot').forEach((d, i) => d.classList.toggle('active', i === testiCurrent));
-}
-
-function slideTesti(dir) {
-  if (!testiTrack) return;
-  const cards   = testiTrack.querySelectorAll('.testi-card');
-  const visible = getVisibleTesti();
-  const max     = cards.length - visible;
-  goTesti(testiCurrent + dir < 0 ? max : testiCurrent + dir > max ? 0 : testiCurrent + dir);
-}
-
-// Auto-play Testimonials
-let testiAuto = null;
-if (testiTrack) {
-  testiAuto = setInterval(() => slideTesti(1), 5500);
-  const testiSlider = document.getElementById('testiSlider');
-  if (testiSlider) {
-    testiSlider.addEventListener('mouseenter', () => clearInterval(testiAuto));
-    testiSlider.addEventListener('mouseleave', () => {
-      testiAuto = setInterval(() => slideTesti(1), 5500);
-    });
-  }
-}
-
-window.addEventListener('load', initTesti);
-window.addEventListener('resize', () => { testiCurrent = 0; initTesti(); goTesti(0); });
 
 
 // ============================================================
@@ -763,6 +912,216 @@ document.querySelectorAll('.gal-item').forEach(item => {
 
 
 // ============================================================
+// RAZORPAY-STYLE HORIZONTAL PUSH STACKED CARD CONTROLLER
+// ============================================================
+let currentStackedIndex = 0;
+const CAMPUS_NAMES_MAP = [
+  "Korattur Campus",
+  "Avadi Campus",
+  "J.N. Road Campus",
+  "Vidhya Mandhir",
+  "Vidhyaalayaa Matric"
+];
+
+function initHorizontalStackedCards() {
+  const track = document.getElementById('hStackedTrack');
+  const cards = document.querySelectorAll('.h-campus-card');
+  const tabBtns = document.querySelectorAll('.h-tab-btn');
+  const progressFill = document.getElementById('hProgressFill');
+  const progressCounter = document.getElementById('hProgressCounter');
+  const prevBtn = document.getElementById('hNavPrev');
+  const nextBtn = document.getElementById('hNavNext');
+
+  if (!track || !cards.length) return;
+
+  let ticking = false;
+
+  function renderStack(floatIndex) {
+    const isDesktop = window.innerWidth > 768;
+
+    cards.forEach((card, i) => {
+      if (!isDesktop) {
+        card.style.transform = '';
+        card.style.opacity = '';
+        card.style.filter = '';
+        card.style.zIndex = '';
+        card.style.pointerEvents = '';
+        return;
+      }
+
+      const diff = i - floatIndex;
+
+      if (diff > 0) {
+        // Card entering from right side
+        const xPercent = Math.min(115, diff * 105);
+        card.style.transform = `translateX(${xPercent}%) scale(1)`;
+        card.style.zIndex = 20 + i;
+        card.style.filter = 'brightness(1)';
+        card.style.opacity = diff > 1.2 ? '0' : '1';
+        card.style.pointerEvents = diff < 0.2 ? 'auto' : 'none';
+      } else {
+        // Card is active or pushed left
+        // leftShift creates the visible layered stack on the left
+        const leftShift = Math.max(-55, diff * 36);
+        const scale = Math.max(0.92, 1 + diff * 0.036);
+        const brightness = Math.max(0.78, 1 + diff * 0.1);
+        const opacity = diff < -2.2 ? '0' : '1';
+
+        card.style.transform = `translateX(${leftShift}px) scale(${scale})`;
+        card.style.zIndex = 10 + i;
+        card.style.filter = `brightness(${brightness})`;
+        card.style.opacity = opacity;
+        card.style.pointerEvents = diff > -0.5 ? 'auto' : 'none';
+      }
+    });
+
+    // Update active tab and indicator counters
+    const roundedIndex = Math.min(cards.length - 1, Math.max(0, Math.round(floatIndex)));
+    if (roundedIndex !== currentStackedIndex) {
+      currentStackedIndex = roundedIndex;
+      updateStackedUI(roundedIndex);
+    }
+  }
+
+  function updateStackedUI(index) {
+    // Tab pill indicators
+    tabBtns.forEach((btn, idx) => {
+      if (idx === index) {
+        btn.classList.add('active');
+      } else {
+        btn.classList.remove('active');
+      }
+    });
+
+    // Bottom progress bar
+    if (progressFill) {
+      progressFill.style.width = `${((index + 1) / cards.length) * 100}%`;
+    }
+    if (progressCounter) {
+      progressCounter.textContent = `${index + 1} of ${cards.length} · ${CAMPUS_NAMES_MAP[index]}`;
+    }
+
+    // Prev / Next arrow state
+    if (prevBtn) {
+      prevBtn.style.opacity = index === 0 ? '0.35' : '1';
+      prevBtn.style.pointerEvents = index === 0 ? 'none' : 'auto';
+    }
+    if (nextBtn) {
+      nextBtn.style.opacity = index === cards.length - 1 ? '0.35' : '1';
+      nextBtn.style.pointerEvents = index === cards.length - 1 ? 'none' : 'auto';
+    }
+  }
+
+  function onScroll() {
+    if (window.innerWidth <= 768) return;
+
+    const stickyOffset = 85;
+    const trackRect = track.getBoundingClientRect();
+    const trackTop = trackRect.top + window.scrollY - stickyOffset;
+    const scrollDistance = track.offsetHeight - window.innerHeight;
+
+    if (scrollDistance <= 0) return;
+
+    const scrolled = window.scrollY - trackTop;
+    const progress = Math.min(1, Math.max(0, scrolled / scrollDistance));
+    const floatIndex = progress * (cards.length - 1);
+
+    renderStack(floatIndex);
+    ticking = false;
+  }
+
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(onScroll);
+      ticking = true;
+    }
+  }, { passive: true });
+
+  window.addEventListener('resize', () => {
+    renderStack(currentStackedIndex);
+  }, { passive: true });
+
+  // Expose methods globally for inline onclick handlers
+  window.goToStackedCard = function(targetIndex) {
+    if (targetIndex < 0 || targetIndex >= cards.length) return;
+    currentStackedIndex = targetIndex;
+    updateStackedUI(targetIndex);
+
+    if (window.innerWidth > 768) {
+      const stickyOffset = 85;
+      const trackRect = track.getBoundingClientRect();
+      const trackTop = trackRect.top + window.scrollY - stickyOffset;
+      const scrollDistance = track.offsetHeight - window.innerHeight;
+      const targetScroll = trackTop + (targetIndex / (cards.length - 1)) * scrollDistance;
+
+      window.scrollTo({
+        top: targetScroll,
+        behavior: 'smooth'
+      });
+      renderStack(targetIndex);
+    } else {
+      const targetCard = cards[targetIndex];
+      if (targetCard) {
+        targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+  };
+
+  window.stepStackedCard = function(dir) {
+    const nextIndex = Math.min(cards.length - 1, Math.max(0, currentStackedIndex + dir));
+    window.goToStackedCard(nextIndex);
+  };
+
+  // Initial render at card 0
+  renderStack(0);
+  updateStackedUI(0);
+}
+
+// ============================================================
+// ACADEMIC YEAR EVENT SWITCHER (2024-2025, 2023-2024, 2022-2023)
+// ============================================================
+window.switchEventYear = function(year, ev) {
+  if (ev) {
+    ev.preventDefault();
+  }
+  
+  const cleanYear = year.trim();
+  const displayYear = cleanYear.replace('-', ' - ');
+  
+  // 1. Update the banner header text
+  const displayEl = document.getElementById('activeYearDisplay');
+  if (displayEl) {
+    displayEl.textContent = displayYear;
+  }
+  
+  // 2. Update button active states
+  const buttons = document.querySelectorAll('.event-year-btn');
+  buttons.forEach(btn => {
+    const btnText = btn.textContent.trim().replace(/\s+/g, '');
+    const isTarget = btnText === cleanYear.replace(/\s+/g, '');
+    btn.classList.toggle('active', isTarget);
+  });
+  
+  // 3. Switch active pane
+  const panes = document.querySelectorAll('.events-year-pane');
+  panes.forEach(pane => {
+    pane.classList.remove('active');
+  });
+  const targetPane = document.getElementById('pane-' + cleanYear);
+  if (targetPane) {
+    targetPane.classList.add('active');
+  }
+  
+  // 4. Smoothly scroll into view
+  const eventsSec = document.getElementById('events');
+  if (eventsSec) {
+    const yOffset = -90;
+    const y = eventsSec.getBoundingClientRect().top + window.pageYOffset + yOffset;
+    window.scrollTo({ top: y, behavior: 'smooth' });
+  }
+};
+
+// ============================================================
 // INITIALIZATION
 // ============================================================
 window.addEventListener('DOMContentLoaded', () => {
@@ -774,7 +1133,13 @@ window.addEventListener('DOMContentLoaded', () => {
     switchCampus("group");
   }
   
+  // Initialize Razorpay-style horizontal stacked card animation
+  initHorizontalStackedCards();
+
   // Dispatch scroll to sync initial navbar state
   window.dispatchEvent(new Event('scroll'));
-  console.log('%cABS Group of Schools Portal Connected', 'color:#1a3c6e;font-size:16px;font-weight:bold;font-family:Poppins,sans-serif;');
+  console.log('%cABS Group of Schools Portal Connected — Horizontal Stacked Scroll Active', 'color:#1a3c6e;font-size:16px;font-weight:bold;font-family:Poppins,sans-serif;');
 });
+
+
+

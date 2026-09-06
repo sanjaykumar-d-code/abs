@@ -4,7 +4,7 @@
   "description": "ABS Group of Schools Portal",
   "main": "index.html",
   "scripts": {
-    "dev": "npx -y http-server -p 3000"
+    "dev": "npx -y http-server -p 3000 -c-1"
   },
   "keywords": [],
   "author": "",
