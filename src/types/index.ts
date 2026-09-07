@@ -103,6 +103,7 @@ export interface SchoolEvent {
   excerpt: string;
   description: string;
   image: string;
+  carouselImages?: string[];
   isUpcoming: boolean;
   registrationRequired: boolean;
   seatsLeft?: number;
