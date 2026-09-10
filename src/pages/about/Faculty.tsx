@@ -42,7 +42,7 @@ export const Faculty: React.FC = () => {
               onClick={() => setSelectedDepartment(dept)}
               className={`px-4 py-2 rounded-xl text-xs font-semibold tracking-wide transition-all ${
                 selectedDepartment === dept
-                  ? 'bg-slate-900 text-white shadow-xs'
+                  ? 'bg-white border border-slate-200/80 text-white shadow-xs'
                   : 'text-slate-600 hover:text-slate-900 hover:bg-white'
               }`}
             >
@@ -112,7 +112,7 @@ export const Faculty: React.FC = () => {
           </div>
           <Link
             to="/careers"
-            className="px-6 py-3 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all flex-shrink-0"
+            className="px-6 py-3 bg-white border border-slate-200/80 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all flex-shrink-0"
           >
             View Open Positions
           </Link>

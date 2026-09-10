@@ -44,7 +44,7 @@ export const Facilities: React.FC = () => {
               onClick={() => setActiveCategory(cat)}
               className={`px-4 py-2 rounded-xl text-xs font-semibold tracking-wide transition-all ${
                 activeCategory === cat
-                  ? 'bg-slate-900 text-white shadow-xs'
+                  ? 'bg-white border border-slate-200/80 text-white shadow-xs'
                   : 'text-slate-600 hover:text-slate-900 hover:bg-white'
               }`}
             >
@@ -72,7 +72,7 @@ export const Facilities: React.FC = () => {
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute top-4 left-4">
-                  <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-950/80 text-white backdrop-blur-xs">
+                  <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-50/80 text-white backdrop-blur-xs">
                     {facility.category}
                   </span>
                 </div>

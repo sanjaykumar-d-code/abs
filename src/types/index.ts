@@ -1,12 +1,19 @@
-export interface NavItem {
+export interface NavChild {
   label: string;
-  href?: string;
+  href: string;
+  description?: string;
+  badge?: string;
   children?: {
     label: string;
     href: string;
     description?: string;
-    badge?: string;
   }[];
+}
+
+export interface NavItem {
+  label: string;
+  href?: string;
+  children?: NavChild[];
 }
 
 export interface AcademicDivision {
@@ -98,12 +105,10 @@ export interface SchoolEvent {
   formattedDate: string;
   time: string;
   location: string;
-  category: 'Academic' | 'Arts' | 'Sports' | 'Admissions' | 'Community' | 'Cultural' | 'National Day';
-  academicYear?: string;
+  category: 'Academic' | 'Arts' | 'Sports' | 'Admissions' | 'Community';
   excerpt: string;
   description: string;
   image: string;
-  carouselImages?: string[];
   isUpcoming: boolean;
   registrationRequired: boolean;
   seatsLeft?: number;
@@ -113,7 +118,7 @@ export interface FacultyMember {
   id: string;
   name: string;
   role: string;
-  department: 'Leadership' | 'STEM & Sciences' | 'Humanities & Languages' | 'Visual & Performing Arts' | 'Physical Education' | 'Student Wellbeing' | 'School Leadership';
+  department: 'Leadership' | 'STEM & Sciences' | 'Humanities & Languages' | 'Visual & Performing Arts' | 'Physical Education' | 'Student Wellbeing';
   qualifications: string;
   experienceYears: number;
   bio: string;

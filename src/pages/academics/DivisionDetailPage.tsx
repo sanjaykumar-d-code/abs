@@ -127,7 +127,7 @@ export const DivisionDetailPage: React.FC<DivisionDetailPageProps> = ({ division
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           
-          <div className="p-8 sm:p-10 rounded-3xl bg-slate-900 text-white border border-slate-800 space-y-6">
+          <div className="p-8 sm:p-10 rounded-3xl bg-white border border-slate-200/80 text-white border border-slate-800 space-y-6">
             <div>
               <span className="text-xs font-bold uppercase tracking-widest text-amber-400 block mb-1">Core Syllabi</span>
               <h3 className="font-serif text-2xl font-bold text-white">Academic Subjects</h3>

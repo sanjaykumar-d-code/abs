@@ -69,7 +69,7 @@ export const Leadership: React.FC = () => {
 
       {/* Board of Governors */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-slate-950 text-white rounded-3xl p-8 sm:p-14 space-y-10 border border-slate-900 shadow-2xl">
+        <div className="bg-slate-50 text-white rounded-3xl p-8 sm:p-14 space-y-10 border border-slate-900 shadow-2xl">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="text-xs font-bold uppercase tracking-widest text-amber-400">Trust & Oversight</span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold text-white">
@@ -84,7 +84,7 @@ export const Leadership: React.FC = () => {
             {boardOfGovernors.map((gov, idx) => (
               <div
                 key={idx}
-                className="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-2 hover:border-amber-400/50 transition-colors"
+                className="p-6 rounded-2xl bg-white border border-slate-200/80 border border-slate-800 space-y-2 hover:border-amber-400/50 transition-colors"
               >
                 <div className="w-8 h-8 rounded-lg bg-amber-400/20 text-amber-400 flex items-center justify-center mb-3">
                   <ShieldCheck className="w-4 h-4" />

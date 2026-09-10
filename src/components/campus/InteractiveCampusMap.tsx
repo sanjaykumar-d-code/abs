@@ -18,7 +18,7 @@ export const InteractiveCampusMap: React.FC = () => {
     <div className="bg-white rounded-3xl border border-slate-200/90 shadow-xl overflow-hidden">
       
       {/* Interactive Controls Header */}
-      <div className="p-6 bg-slate-900 text-white flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-800">
+      <div className="p-6 bg-white border border-slate-200/80 text-white flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-800">
         <div>
           <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-400 mb-1">
             <Layers className="w-3.5 h-3.5" />
@@ -51,7 +51,7 @@ export const InteractiveCampusMap: React.FC = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-0">
         
         {/* Left Interactive Map Canvas */}
-        <div className="lg:col-span-7 relative min-h-[380px] sm:min-h-[460px] bg-slate-950 overflow-hidden flex items-center justify-center p-4">
+        <div className="lg:col-span-7 relative min-h-[380px] sm:min-h-[460px] bg-slate-50 overflow-hidden flex items-center justify-center p-4">
           
           {/* Architectural Background Pattern */}
           <div className="absolute inset-0 opacity-20 bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:24px_24px]" />
@@ -113,7 +113,7 @@ export const InteractiveCampusMap: React.FC = () => {
                   </div>
                   
                   {/* Floating tooltip on hover */}
-                  <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 hidden group-hover:block whitespace-nowrap px-2.5 py-1 bg-slate-900 text-white text-[11px] font-semibold rounded-md shadow-xl border border-slate-700 pointer-events-none z-30">
+                  <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 hidden group-hover:block whitespace-nowrap px-2.5 py-1 bg-white border border-slate-200/80 text-white text-[11px] font-semibold rounded-md shadow-xl border border-slate-700 pointer-events-none z-30">
                     {facility.name}
                   </span>
                 </button>
@@ -203,7 +203,7 @@ export const InteractiveCampusMap: React.FC = () => {
             </Link>
             <Link
               to="/campus/facilities"
-              className="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white rounded-lg text-xs font-semibold transition-colors"
+              className="px-4 py-2 bg-white border border-slate-200/80 hover:bg-slate-800 text-white rounded-lg text-xs font-semibold transition-colors"
             >
               All Facilities
             </Link>

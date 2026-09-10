@@ -77,15 +77,66 @@ export const AdmissionsOverview: React.FC = () => {
         <GradeCalculator />
       </section>
 
+            {/* Official Admissions Information Flyer */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-r from-amber-500/10 via-slate-900 to-slate-950 rounded-3xl p-8 sm:p-12 border border-amber-400/30 text-white shadow-2xl relative overflow-hidden">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7 space-y-4">
+              <span className="text-xs font-bold uppercase tracking-widest text-amber-400 block">
+                Official Admissions Prospectus
+              </span>
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-white">
+                Admissions Open for Academic Year 2026-2027
+              </h2>
+              <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+                Admissions are now actively open across all 5 ABS campuses for Pre-KG to Class XII (CBSE &amp; Tamil Nadu Matriculation boards). Explore curriculum pathways, campus facilities, and admissions criteria.
+              </p>
+              <div className="flex flex-wrap gap-4 pt-2">
+                <Link
+                  to="/apply"
+                  className="px-6 py-3.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs uppercase tracking-wider rounded-xl transition-all inline-flex items-center gap-2"
+                >
+                  <span>Complete Online Application</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                <a
+                  href="/assets/abs_admissions_flyer.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-wider rounded-xl border border-white/20 transition-all inline-flex items-center gap-2"
+                >
+                  <span>View Full-Size Flyer</span>
+                </a>
+              </div>
+            </div>
+            <div className="lg:col-span-5 flex justify-center">
+              <a 
+                href="/assets/abs_admissions_flyer.png" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="block max-w-sm rounded-2xl overflow-hidden border-2 border-amber-400/50 shadow-2xl hover:scale-[1.02] transition-transform duration-300"
+              >
+                <img
+                  src="/assets/abs_admissions_flyer.png"
+                  alt="ABS Group Admissions Flyer 2026-2027"
+                  className="w-full h-auto object-cover"
+                  loading="lazy"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 3. Quick Links to Fees & Scholarships */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           
-          <div className="p-8 sm:p-10 rounded-3xl bg-slate-900 text-white space-y-4 border border-slate-800 shadow-xl flex flex-col justify-between">
+          <div className="p-8 sm:p-10 rounded-3xl bg-white border border-slate-200/80 text-white space-y-4 border border-slate-800 shadow-xl flex flex-col justify-between">
             <div className="space-y-3">
               <span className="text-xs font-bold uppercase tracking-widest text-amber-400 block">Tuition & Inclusions</span>
               <h3 className="font-serif text-3xl font-bold text-white">Transparent Fee Structure</h3>
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-light">
+              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-light">
                 Review complete tuition breakdowns across Early Years, Primary, Middle, Secondary, and Senior Secondary tiers, including all textbooks and lab resources.
               </p>
             </div>
@@ -111,7 +162,7 @@ export const AdmissionsOverview: React.FC = () => {
             <div className="pt-4">
               <Link
                 to="/admissions/scholarships"
-                className="inline-flex items-center gap-2 px-6 py-3.5 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3.5 bg-white border border-slate-200/80 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all"
               >
                 <span>Explore Scholarships</span>
                 <ArrowRight className="w-4 h-4 text-amber-400" />
@@ -149,3 +200,4 @@ export const AdmissionsOverview: React.FC = () => {
     </div>
   );
 };
+

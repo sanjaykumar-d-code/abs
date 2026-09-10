@@ -128,7 +128,7 @@ export const StudentLifeOverview: React.FC = () => {
               <div className="p-6 pt-0">
                 <Link
                   to={`/student-life/${pillar.slug}`}
-                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-all"
+                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 bg-white border border-slate-200/80 hover:bg-slate-800 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-all"
                 >
                   <span>Explore {pillar.title}</span>
                   <ArrowRight className="w-3.5 h-3.5 text-amber-400" />

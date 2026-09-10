@@ -53,7 +53,7 @@ export const Navbar: React.FC = () => {
   return (
     <>
       {/* Top School Selector Bar */}
-      <div className="w-full bg-slate-900 border-b border-slate-700/60 py-1.5 px-4 hidden lg:block">
+      <div className="w-full bg-white border border-slate-200/80 border-b border-slate-700/60 py-1.5 px-4 hidden lg:block">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <span className="text-xs text-slate-400 font-medium tracking-wide">
             ABS Group of Schools — Educate • Enlighten • Excel
@@ -199,33 +199,77 @@ export const Navbar: React.FC = () => {
                         className="absolute left-0 top-full pt-2 w-72 animate-fade-in z-50"
                         role="menu"
                       >
-                        <div className="bg-white rounded-2xl shadow-xl border border-slate-200/90 p-2 ring-1 ring-black/5 overflow-hidden">
+                        <div className="bg-white rounded-2xl shadow-xl border border-slate-200/90 p-2 ring-1 ring-black/5">
                           <div className="space-y-0.5">
-                            {item.children.map((child) => (
-                              <Link
-                                key={child.href}
-                                to={child.href}
-                                className={`group flex flex-col p-2.5 rounded-xl transition-all ${
-                                  location.pathname === child.href
-                                    ? 'bg-amber-50 text-slate-900 font-semibold border-l-2 border-amber-500'
-                                    : 'hover:bg-slate-50 text-slate-700'
-                                }`}
-                                role="menuitem"
-                                onClick={() => setActiveDropdown(null)}
-                              >
-                                <div className="flex items-center justify-between">
-                                  <span className="text-xs font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">
-                                    {child.label}
-                                  </span>
-                                  <ArrowRight className="w-3.5 h-3.5 text-slate-300 group-hover:text-amber-600 group-hover:translate-x-0.5 transition-all" />
-                                </div>
-                                {child.description && (
-                                  <span className="text-[11px] text-slate-500 line-clamp-1 mt-0.5 font-normal">
-                                    {child.description}
-                                  </span>
-                                )}
-                              </Link>
-                            ))}
+                            {item.children.map((child) => {
+                              const hasSub = child.children && child.children.length > 0;
+
+                              if (hasSub) {
+                                return (
+                                  <div key={child.href} className="relative group/sub">
+                                    <Link
+                                      to={child.href}
+                                      className={`flex items-center justify-between p-2.5 rounded-xl transition-all ${
+                                        location.pathname.startsWith(child.href)
+                                          ? 'bg-amber-50 text-slate-900 font-semibold border-l-2 border-amber-500'
+                                          : 'hover:bg-slate-50 text-slate-700'
+                                      }`}
+                                      role="menuitem"
+                                      onClick={() => setActiveDropdown(null)}
+                                    >
+                                      <span className="text-xs font-semibold text-slate-900 group-hover/sub:text-amber-700 transition-colors">
+                                        {child.label}
+                                      </span>
+                                      <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover/sub:text-amber-600 group-hover/sub:translate-x-0.5 transition-all" />
+                                    </Link>
+
+                                    {/* Flyout Submenu */}
+                                    <div className="absolute left-full top-0 pl-1.5 hidden group-hover/sub:block z-50 w-64 animate-fade-in">
+                                      <div className="bg-white rounded-2xl shadow-2xl border border-slate-200/90 p-2 ring-1 ring-black/5">
+                                        <div className="space-y-0.5">
+                                          {child.children!.map((subChild) => (
+                                            <Link
+                                              key={subChild.href}
+                                              to={subChild.href}
+                                              className={`flex items-center justify-between p-2.5 rounded-xl text-xs font-semibold transition-all ${
+                                                location.pathname === subChild.href
+                                                  ? 'bg-amber-50 text-amber-900 font-bold border-l-2 border-amber-500'
+                                                  : 'hover:bg-slate-50 text-slate-700 hover:text-amber-700'
+                                              }`}
+                                              onClick={() => setActiveDropdown(null)}
+                                            >
+                                              <span>{subChild.label}</span>
+                                              <ArrowRight className="w-3 h-3 text-slate-300" />
+                                            </Link>
+                                          ))}
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                );
+                              }
+
+                              return (
+                                <Link
+                                  key={child.href}
+                                  to={child.href}
+                                  className={`group flex flex-col p-2.5 rounded-xl transition-all ${
+                                    location.pathname === child.href
+                                      ? 'bg-amber-50 text-slate-900 font-semibold border-l-2 border-amber-500'
+                                      : 'hover:bg-slate-50 text-slate-700'
+                                  }`}
+                                  role="menuitem"
+                                  onClick={() => setActiveDropdown(null)}
+                                >
+                                  <div className="flex items-center justify-between">
+                                    <span className="text-xs font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">
+                                      {child.label}
+                                    </span>
+                                    <ArrowRight className="w-3.5 h-3.5 text-slate-300 group-hover:text-amber-600 group-hover:translate-x-0.5 transition-all" />
+                                  </div>
+                                </Link>
+                              );
+                            })}
                           </div>
                         </div>
                       </div>

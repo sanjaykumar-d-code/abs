@@ -7,66 +7,72 @@ export const navigationData: NavItem[] = [
   },
   {
     label: 'About Us',
+    href: '/about',
     children: [
-      { label: 'About ABS', href: '/about', description: 'Vision, core values & our educational philosophy' },
-      { label: 'Our Story', href: '/about/story', description: 'Heritage, founding journey & milestone timeline' },
-      { label: 'Leadership & Governance', href: '/about/leadership', description: 'Meet the Board of Governors & Head of School' },
-      { label: 'Faculty Directory', href: '/about/faculty', description: 'World-class mentors, educators & researchers' },
-      { label: 'Careers at ABS', href: '/careers', description: 'Join our distinguished team of passionate educators' },
+      { label: 'About Overview', href: '/about' },
+      { label: 'Our Legacy & Story', href: '/about#our-legacy' },
+      { label: 'Vision, Mission & Motto', href: '/about#vision-mission-motto' },
+      { label: "Founder's Message", href: '/about#founders-message' },
+      { label: 'Leadership & Directors', href: '/about#managing-director' },
+      { label: 'Academic Mentors & Faculty', href: '/about#academic-director' },
     ]
   },
   {
     label: 'Campus',
+    href: '/campus',
     children: [
-      { label: 'Campus Overview', href: '/campus', description: 'Architectural tour, sustainable grounds & interactive map' },
-      { label: 'World-Class Facilities', href: '/campus/facilities', description: 'Laboratories, digital libraries, auditorium & studios' },
-      { label: 'Book a Campus Visit', href: '/book-a-visit', description: 'Schedule an in-person private guided tour with admissions' },
+      { label: 'Campus Overview', href: '/campus' },
+      { label: 'Our Five Campuses', href: '/campus#campuses' },
+      { label: 'Smart Labs & Infrastructure', href: '/campus#learning-spaces' },
+      { label: 'Sports & Athletics Pavilion', href: '/campus#sports' },
+      { label: 'Arts & Creativity Studios', href: '/campus#arts' },
+      { label: 'Safety & 100% CCTV', href: '/campus#safety' },
+      { label: 'Interactive Campus Map', href: '/campus#map' },
     ]
   },
   {
     label: 'Academics',
+    href: '/academics',
     children: [
-      { label: 'Academics Overview', href: '/academics', description: 'Rigorous, inquiry-led holistic curriculum framework' },
-      { label: 'Early Years (Ages 3–5)', href: '/academics/early-years', description: 'Pre-K & Kindergarten inquiry-based learning' },
-      { label: 'Primary School (Grades 1–5)', href: '/academics/primary', description: 'Foundational literacy, numeracy & exploratory science' },
-      { label: 'Middle School (Grades 6–8)', href: '/academics/middle-school', description: 'Critical thinking, interdisciplinary projects & self-discovery' },
-      { label: 'Secondary School (Grades 9–10)', href: '/academics/secondary', description: 'Board examination rigor & conceptual mastery' },
-      { label: 'Senior Secondary (Grades 11–12)', href: '/academics/senior-secondary', description: 'Advanced streams in Science, Commerce & Humanities' },
+      { label: 'Academic Philosophy', href: '/academics' },
+      { label: 'Curriculum & Pedagogy', href: '/academics#curriculum' },
+      { label: 'Learning Journey (KG to XII)', href: '/academics#journey' },
+      { label: 'Teaching & Digital Innovation', href: '/academics#teaching' },
+      { label: 'Academic Support & Enrichment', href: '/academics#support' },
+      { label: 'Assessment & Progress', href: '/academics#assessment' },
     ]
   },
   {
-    label: 'Co-Curricular Activities',
+    label: 'Co-Curricular',
+    href: '/student-life',
     children: [
-      { label: 'Student Life Overview', href: '/student-life', description: 'House system, leadership, clubs & vibrant daily life' },
-      { label: 'Arts & Culture', href: '/student-life/arts', description: 'Visual arts, theatre productions, choir & instrumental music' },
-      { label: 'Athletics & Sports', href: '/student-life/athletics', description: 'Olympic-standard coaching, fitness & championship teams' },
-      { label: 'Innovation & Technology', href: '/student-life/innovation', description: 'Robotics, coding labs, AI incubator & maker spaces' },
-      { label: 'Community & Service', href: '/student-life/community', description: 'Social impact, environmental sustainability & outreach' },
+      { label: 'Student Life Overview', href: '/student-life' },
+      { label: 'Sports & Athletics', href: '/student-life#athletics' },
+      { label: 'Visual & Performing Arts', href: '/student-life#arts' },
+      { label: 'Robotics, Coding & STEM', href: '/student-life#innovation' },
+      { label: 'Community Service & Leadership', href: '/student-life#community' },
     ]
   },
   {
     label: 'Events',
+    href: '/events',
     children: [
-      { label: 'Calendar & Events', href: '/events', description: 'Upcoming exhibitions, open houses & athletic tournaments' },
+      { label: 'Events Calendar', href: '/events' },
+      { label: 'Upcoming Highlights', href: '/events/upcoming' },
+      { label: 'Annual Sports Day & Symposia', href: '/events/featured' },
     ]
   },
   {
     label: 'Achievements',
-    children: [
-      { label: 'Student Achievements', href: '/achievements', description: 'Awards, accolades & recognitions earned by our students' },
-    ]
+    href: '/achievements',
   },
   {
     label: 'Alumni',
-    children: [
-      { label: 'Alumni Network', href: '/alumni', description: 'Global community of graduates excelling worldwide' },
-    ]
+    href: '/alumni',
   },
   {
-    label: 'Blogs',
-    children: [
-      { label: 'ABS Journal', href: '/journal', description: 'Educational insights, thought leadership & student stories' },
-    ]
+    label: 'Journal',
+    href: '/journal',
   },
 ];
 
@@ -77,23 +83,23 @@ export const schools = [
     isHub: true,
   },
   {
-    label: 'ABS Global Smart School — Korattur (CBSE)',
+    label: 'ABS Global Smart School - Korattur (CBSE)',
     href: 'https://www.absglobalsmartschool.com',
   },
   {
-    label: 'ABS Global Smart School — Avadi (CBSE)',
+    label: 'ABS Global Smart School - Avadi (CBSE)',
     href: 'https://www.absglobalsmartschoolavadi.com',
   },
   {
-    label: 'ABS Global Smart School — J.N. Road (CBSE)',
+    label: 'ABS Global Smart School - J.N. Road (CBSE)',
     href: 'https://www.absglobalsmartschooljnroad.com',
   },
   {
-    label: 'ABS Vidhya Mandhir — Thiruvallur (CBSE)',
+    label: 'ABS Vidhya Mandhir - Thiruvallur (CBSE)',
     href: 'https://www.absvidhyamandhir.com',
   },
   {
-    label: 'ABS Vidhyaalayaa — Thiruvallur (Matric)',
+    label: 'ABS Vidhyaalayaa - Thiruvallur (Matric)',
     href: 'https://www.absvidhyaalayaa.com',
   },
 ];

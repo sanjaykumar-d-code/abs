@@ -92,7 +92,7 @@ export const QuickSearchModal: React.FC<QuickSearchModalProps> = ({ isOpen, onCl
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/60 backdrop-blur-sm p-4 sm:p-6 md:p-20 flex justify-center items-start animate-fade-in" role="dialog" aria-modal="true">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-50/60 backdrop-blur-sm p-4 sm:p-6 md:p-20 flex justify-center items-start animate-fade-in" role="dialog" aria-modal="true">
       <div
         className="w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden transform transition-all animate-slide-up"
         onClick={(e) => e.stopPropagation()}

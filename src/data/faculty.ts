@@ -6,107 +6,161 @@ export const leadershipTeam: FacultyMember[] = [
     name: 'Dr. S. Subramanian, M.B.B.S., D.C.H., Ph.D.',
     role: 'Founder & Chairman',
     department: 'Leadership',
-    qualifications: 'M.B.B.S., D.C.H., Ph.D. in Child Healthcare & Education',
-    experienceYears: 30,
-    bio: 'Renowned pediatrician and visionary educationist. In 2009, Dr. Subramanian founded ABS Group of Schools to deliver world-class academic rigour, moral grounding, and holistic personal development.',
+    qualifications: 'M.B.B.S., D.C.H., Ph.D. in Child Health & Philanthropy',
+    experienceYears: 35,
+    bio: 'Visionary medical practitioner and philanthropist who founded the ABS Group of Schools in 2009 with a heartfelt mission to deliver world-class, value-based education starting from his hometown of Thiruvallur.',
     image: '/assets/management/subramanian.jpg',
-    quote: 'At ABS, our relentless endeavour is to blend moral grounding, scientific rigor, and individual mentorship so that every child flourishes into a confident, compassionate global citizen.'
+    quote: 'Education is the greatest transformative catalyst granted to humanity. At ABS, our relentless endeavour is to blend moral grounding, scientific rigor, and individual mentorship so that every child flourishes into a confident, compassionate global citizen.'
   },
   {
-    id: 'dr-satish',
-    name: 'Dr. C. Satish, M.A., M.Ed., Ph.D.',
-    role: 'Director General - Academics',
+    id: 'dr-prema-subramanian',
+    name: 'Dr. Prema Subramanian, M.B.B.S., D.G.O.',
+    role: 'Treasurer & Co-Founder',
     department: 'Leadership',
-    qualifications: 'National Award for Best Principal, Former Principal DAV Boys Gopalapuram (35+ Years CBSE Leadership)',
+    qualifications: 'M.B.B.S., D.G.O. (Senior Medical Consultant)',
+    experienceYears: 32,
+    bio: 'Oversees institutional health systems, student well-being frameworks, sanitary protocols, and prudent financial stewardship across all five ABS institutions.',
+    image: '/assets/management/prema.jpg',
+    quote: 'A child who feels emotionally secure, healthy, and genuinely cared for possesses boundless courage to achieve academic excellence.'
+  },
+  {
+    id: 'dr-sakthi-balasundaram',
+    name: 'Dr. S. Sakthi Balasundaram, M.S., M.Ch.',
+    role: 'Secretary & Managing Trustee',
+    department: 'Leadership',
+    qualifications: 'M.S., M.Ch. (Surgical Specialist & Educational Technologist)',
+    experienceYears: 20,
+    bio: 'Drives technological modernizations, STEM robotics laboratories, digital smart classroom integrations, and integrated NEET/IIT-JEE coaching architectures across the group.',
+    image: '/assets/management/sakthi.jpg',
+    quote: 'We equip young minds not merely for standardized tests, but to innovate boldly and solve real-world problems with scientific precision and human empathy.'
+  },
+  {
+    id: 'ca-tholkappian',
+    name: 'CA M.S. Tholkappian, FCA, DISA',
+    role: 'Trustee & Financial Advisor',
+    department: 'Leadership',
+    qualifications: 'FCA, DISA (Chartered Accountant & Information Systems Auditor)',
+    experienceYears: 25,
+    bio: 'Steers financial governance, institutional compliance, and ethical standards, ensuring transparent stewardship and continuous infrastructure expansion.',
+    image: '/assets/management/tholkappian.jpg',
+    quote: 'Integrity and discipline in governance are the bedrocks upon which enduring institutions of educational excellence are built.'
+  },
+  {
+    id: 'dr-c-satish',
+    name: 'Dr. C. Satish, M.A., M.Phil., Ph.D.',
+    role: 'Director General of Academics',
+    department: 'Leadership',
+    qualifications: 'Ph.D. in Education (Former Principal, DAV Boys Sr. Sec. School, Gopalapuram)',
     experienceYears: 38,
-    bio: 'Eminent educationist and recipient of the National Award for Best Principal. Dr. Satish steers curriculum innovation, high-order thinking frameworks, and entrance exam preparation across all ABS institutions.',
+    bio: 'Renowned educationist who served with distinction as Principal of DAV Gopalapuram. Dr. Satish mentors faculty, shapes rigorous CBSE curricula, and guides competitive exam prep across all campuses.',
     image: '/assets/management/satish.jpg',
-    quote: 'Academic excellence is an attitude of relentless inquiry, disciplined pursuit of conceptual depth, and moral uprightness.'
+    quote: 'Rigorous conceptual clarity combined with disciplined daily practice turns ordinary students into extraordinary national achievers.'
   },
   {
     id: 'mrs-vandana-sharma',
-    name: 'Mrs. Vandana Sharma, M.Sc., M.Ed.',
+    name: 'Mrs. Vandana Sharma, M.A., B.Ed.',
     role: 'Academic Director',
     department: 'Leadership',
-    qualifications: 'M.Sc., M.Ed. in Pedagogical Frameworks & School Management',
+    qualifications: 'M.A., B.Ed., Certified CBSE Master Educator & Curriculum Designer',
     experienceYears: 22,
-    bio: 'Leads curriculum integration, teacher training, experiential digital smart learning, and formative assessment design across all ABS Group CBSE schools.',
+    bio: 'Leads curriculum implementation, teacher continuous professional development, activity-based pedagogies, and academic quality assurance across all ABS Global Smart Schools.',
     image: '/assets/management/vandana_sharma.png',
-    quote: 'True learning empowers students to explore fearlessly, think critically, and lead with empathy in a rapidly changing world.'
-  },
-  {
-    id: 'mrs-prema-subramanian',
-    name: 'Mrs. Prema Subramanian',
-    role: 'Vice Chairperson & Treasurer',
-    department: 'Leadership',
-    qualifications: 'Educational Administrator & Financial Trustee',
-    experienceYears: 25,
-    bio: 'Guiding institutional growth, student welfare, cultural preservation, and philanthropic scholarship programs across the ABS Group of Schools.',
-    image: '/assets/management/prema.jpg',
-    quote: 'Nurturing discipline, integrity, and warmth within a safe and caring campus environment.'
-  },
-  {
-    id: 'mrs-sakthi-subramanian',
-    name: 'Mrs. Sakthi Subramanian',
-    role: 'Correspondent & Secretary',
-    department: 'Leadership',
-    qualifications: 'Institutional Administration & Academic Operations',
-    experienceYears: 18,
-    bio: 'Oversees statutory compliance, university partnerships, campus infrastructure enhancements, and community engagement for ABS campuses.',
-    image: '/assets/management/sakthi.jpg',
-    quote: 'Empowering our faculty and students with world-class infrastructure and pedagogical tools.'
-  },
-  {
-    id: 'er-tholkappian',
-    name: 'Er. S. Tholkappian, B.E., M.B.A.',
-    role: 'Trustee & Executive Director',
-    department: 'Leadership',
-    qualifications: 'B.E., M.B.A. (Technology Management)',
-    experienceYears: 15,
-    bio: 'Drives digital transformation, smart IT infrastructure, robotics laboratories, and operational modernizations across all ABS campuses.',
-    image: '/assets/management/tholkappian.jpg',
-    quote: 'Infusing state-of-the-art technological innovation into modern institutional governance and student learning.'
+    quote: 'True pedagogy nurtures curiosity first; when a child is engaged emotionally and intellectually, deep learning follows naturally.'
   }
 ];
 
 export const facultyDirectory: FacultyMember[] = [
   ...leadershipTeam,
   {
-    id: 'mrs-gowri-dinesh',
-    name: 'Mrs. Gowri Dinesh, M.Sc., M.Ed., M.Phil.',
-    role: 'Principal — ABS Global Smart School, Korattur',
-    department: 'School Leadership',
-    qualifications: 'M.Sc., M.Ed., M.Phil. in Science & Education',
-    experienceYears: 22,
-    bio: 'CBSE Affiliation No. 1931489 (School Code: 56501). Expert in secondary science education, student discipline, and holistic campus administration.',
-    image: '/assets/korattur_campus.jpg'
+    id: 'mrs-rathnabai',
+    name: 'Mrs. Rathnabai R., M.Sc., M.Ed., M.Phil.',
+    role: 'Principal - ABS Vidhyaalayaa Matric School',
+    department: 'Leadership',
+    qualifications: 'M.Sc., M.Ed., M.Phil.',
+    experienceYears: 25,
+    bio: 'Under her visionary leadership, ABS Vidhyaalayaa has sustained 16 unbroken years of 100% board examination passes and state/district ranks.',
+    image: '/assets/management/prema.jpg',
+    quote: 'Guided by our motto "Focus is Success", we inspire our students to set audacious goals and realize them through relentless dedication.'
   },
   {
     id: 'ms-deivanai',
     name: 'Ms. S. Deivanai, M.Sc., B.Ed.',
-    role: 'Principal — ABS Global Smart School, Avadi',
-    department: 'School Leadership',
-    qualifications: 'M.Sc., B.Ed. in Mathematics & Sciences',
-    experienceYears: 19,
-    bio: 'CBSE Affiliation No. 1931580 (School Code: 56598). Leads the 5-acre eco-campus with focus on STEM, athletics, and NEET/JEE foundations.',
-    image: '/assets/avadi_campus.jpg'
+    role: 'Principal - ABS Global Smart School, Avadi',
+    department: 'Leadership',
+    qualifications: 'M.Sc., B.Ed.',
+    experienceYears: 18,
+    bio: 'Leads the 5-acre Mango Gardens eco-campus at Avadi, integrating digital pedagogy with athletics, arts, and personalized academic counseling.',
+    image: '/assets/management/vandana_sharma.png',
+    quote: 'Every child possesses a unique spark. In our green, nurturing ecosystem, that spark becomes a brilliant beacon of achievement.'
   },
   {
     id: 'mrs-gayathri-kannan',
     name: 'Mrs. K. Gayathri Kannan, M.A., B.Ed.',
-    role: 'Principal — ABS Global Smart School, J.N. Road',
-    department: 'School Leadership',
-    qualifications: 'M.A., B.Ed. in English & Educational Leadership',
+    role: 'Principal - ABS Global Smart School, J.N. Road',
+    department: 'Leadership',
+    qualifications: 'M.A., B.Ed.',
     experienceYears: 17,
-    bio: 'CBSE Affiliation No. 1931689 (School Code: 56641). Dedicated to individualized student mentoring, linguistic fluency, and board results.',
-    image: '/assets/jnroad_campus.jpg'
+    bio: 'Spearheads the premier CBSE center in Thiruvallur town opposite Municipal Office, delivering individual mentoring and digital classroom education.',
+    image: '/assets/management/prema.jpg',
+    quote: 'Discipline, compassion, and academic rigor must go hand-in-hand to prepare youth for a complex world.'
+  },
+  {
+    id: 'mr-sundaramurthy',
+    name: 'Mr. S. Sundaramurthy, M.Sc., B.Ed.',
+    role: 'Academic Director (Matric Stream)',
+    department: 'STEM & Sciences',
+    qualifications: 'M.Sc. in Mathematics, B.Ed.',
+    experienceYears: 28,
+    bio: 'Veteran mathematics educator who designs specialized problem-solving modules and Vedic math strategies for board centum achievers.',
+    image: '/assets/management/satish.jpg'
+  },
+  {
+    id: 'stem-dept-head',
+    name: 'Mr. R. Karthikeyan, M.Tech',
+    role: 'Head of Robotics, AI & STEM Labs',
+    department: 'STEM & Sciences',
+    qualifications: 'M.Tech in Robotics & Automation',
+    experienceYears: 12,
+    bio: 'Directs hands-on Arduino, IoT, and competitive robotics projects across Korattur and Avadi campuses.',
+    image: '/assets/infra/it_infra.jpg'
+  },
+  {
+    id: 'senior-science-lead',
+    name: 'Mrs. S. Vijayalakshmi, M.Sc., M.Phil.',
+    role: 'Senior Coordinator - Physics & Chemistry Research',
+    department: 'STEM & Sciences',
+    qualifications: 'M.Sc. in Applied Physics, M.Phil., B.Ed.',
+    experienceYears: 16,
+    bio: 'Mentors senior secondary students in experimental empirical research, lab safety protocols, and Olympiad readiness.',
+    image: '/assets/infra/science_lab.jpg'
+  },
+  {
+    id: 'sports-director',
+    name: 'Coach M. Saravanan, M.P.Ed., NIS',
+    role: 'Director of Physical Education & Sports Academy',
+    department: 'Physical Education',
+    qualifications: 'M.P.Ed., NIS Certified Athletic Coach',
+    experienceYears: 15,
+    bio: 'Trains school teams in athletics, basketball, volleyball, cricket, yoga, and martial arts, securing district and state trophies.',
+    image: '/assets/infra/sports_ground.jpg'
+  },
+  {
+    id: 'fine-arts-mentor',
+    name: 'Mrs. Anuradha Rajan, M.F.A.',
+    role: 'Head of Visual Arts & Cultural Programs',
+    department: 'Visual & Performing Arts',
+    qualifications: 'Master of Fine Arts (Govt. College of Arts), Diploma in Carnatic Vocal',
+    experienceYears: 14,
+    bio: 'Curates annual cultural productions, classical dance workshops, and student exhibitions displayed across campuses.',
+    image: '/assets/infra/art_studio.jpg'
   }
 ];
 
 export const boardOfGovernors = [
-  { name: 'Dr. S. Subramanian, M.B.B.S., D.C.H., Ph.D.', role: 'Founder & Chairman', credentials: 'Founder of ABS Educational Trust & Acclaimed Pediatrician' },
-  { name: 'Mrs. Prema Subramanian', role: 'Vice Chairperson & Treasurer', credentials: 'ABS Educational Trust Leadership & Student Welfare' },
-  { name: 'Mrs. Sakthi Subramanian', role: 'Correspondent & Secretary', credentials: 'Institutional Administration & Academic Operations' },
-  { name: 'Er. S. Tholkappian, B.E., M.B.A.', role: 'Trustee & Executive Director', credentials: 'Technology Management & Infrastructure Development' },
-  { name: 'Dr. C. Satish, M.A., M.Ed., Ph.D.', role: 'Director General - Academics', credentials: 'National Award for Best Principal & 35+ Years CBSE Leadership' }
+  { name: 'Dr. S. Subramanian, M.B.B.S., D.C.H., Ph.D.', role: 'Founder & Chairman of the Board', credentials: 'Chief Patron, ABS Group of Schools' },
+  { name: 'Dr. Prema Subramanian, M.B.B.S., D.G.O.', role: 'Co-Founder & Treasurer', credentials: 'Senior Medical Practitioner & Trust Executive' },
+  { name: 'Dr. S. Sakthi Balasundaram, M.S., M.Ch.', role: 'Secretary & Managing Trustee', credentials: 'Educational Technologist & Healthcare Leader' },
+  { name: 'CA M.S. Tholkappian, FCA, DISA', role: 'Trustee for Finance & Governance', credentials: 'Fellow Chartered Accountant' },
+  { name: 'Dr. C. Satish, M.A., M.Phil., Ph.D.', role: 'Director General of Academics', credentials: 'Former Principal, DAV Boys Gopalapuram' },
+  { name: 'Mrs. Vandana Sharma, M.A., B.Ed.', role: 'Academic Director & Quality Assurance', credentials: 'CBSE Master Trainer' },
 ];

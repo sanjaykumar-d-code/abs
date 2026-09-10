@@ -69,11 +69,11 @@ export const Contact: React.FC = () => {
           <div className="lg:col-span-5 space-y-8">
             
             {/* Quick Contact Cards */}
-            <div className="bg-slate-900 text-white p-8 rounded-3xl space-y-6 shadow-xl border border-slate-800">
+            <div className="bg-white border border-slate-200/80 text-white p-8 rounded-3xl space-y-6 shadow-xl border border-slate-800">
               <span className="text-xs font-bold uppercase tracking-widest text-amber-400 block">Headquarters</span>
               <h3 className="font-serif text-2xl font-bold text-white">Campus Information</h3>
 
-              <div className="space-y-4 text-xs sm:text-sm text-slate-300">
+              <div className="space-y-4 text-xs sm:text-sm text-slate-700">
                 <div className="flex items-start gap-3">
                   <MapPin className="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5" />
                   <div>
@@ -169,7 +169,7 @@ export const Contact: React.FC = () => {
                 <div className="pt-4">
                   <button
                     onClick={() => setSubmissionResult(null)}
-                    className="px-6 py-2.5 bg-slate-900 text-white text-xs font-bold uppercase tracking-wider rounded-xl hover:bg-slate-800 transition-colors"
+                    className="px-6 py-2.5 bg-white border border-slate-200/80 text-white text-xs font-bold uppercase tracking-wider rounded-xl hover:bg-slate-800 transition-colors"
                   >
                     Send Another Message
                   </button>

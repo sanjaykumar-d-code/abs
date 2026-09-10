@@ -84,7 +84,7 @@ export const JournalList: React.FC = () => {
 
                   <Link
                     to={`/journal/${featured.slug}`}
-                    className="inline-flex items-center gap-1.5 px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 bg-white border border-slate-200/80 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all"
                   >
                     <span>Read</span>
                     <ArrowRight className="w-3.5 h-3.5 text-amber-400" />
@@ -109,7 +109,7 @@ export const JournalList: React.FC = () => {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold tracking-wide transition-all ${
                   selectedCategory === cat
-                    ? 'bg-slate-900 text-white shadow-xs'
+                    ? 'bg-white border border-slate-200/80 text-white shadow-xs'
                     : 'bg-white text-slate-600 hover:bg-slate-200 border border-slate-200/80'
                 }`}
               >

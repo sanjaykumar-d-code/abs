@@ -99,7 +99,7 @@ export const OurStory: React.FC = () => {
 
       {/* CTA Box */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="p-8 sm:p-12 rounded-3xl bg-slate-950 text-white text-center space-y-6">
+        <div className="p-8 sm:p-12 rounded-3xl bg-slate-50 text-white text-center space-y-6">
           <h3 className="font-serif text-3xl font-bold text-white">Be Part of the Next Chapter</h3>
           <p className="text-sm text-slate-400 max-w-xl mx-auto">
             Discover how your child can thrive within our heritage of excellence, inquiry, and character.

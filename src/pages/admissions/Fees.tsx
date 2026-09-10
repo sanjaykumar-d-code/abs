@@ -44,7 +44,7 @@ export const Fees: React.FC = () => {
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse" role="table">
               <thead>
-                <tr className="bg-slate-900 text-white text-xs font-bold uppercase tracking-wider">
+                <tr className="bg-white border border-slate-200/80 text-white text-xs font-bold uppercase tracking-wider">
                   <th className="py-4 px-6">Division & Grades</th>
                   <th className="py-4 px-6">Term Tuition</th>
                   <th className="py-4 px-6">Annual Tuition</th>
@@ -105,7 +105,7 @@ export const Fees: React.FC = () => {
           </div>
           <Link
             to="/admissions/scholarships"
-            className="px-6 py-3.5 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all flex-shrink-0"
+            className="px-6 py-3.5 bg-white border border-slate-200/80 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all flex-shrink-0"
           >
             Explore Scholarships
           </Link>

@@ -118,7 +118,7 @@ export const Careers: React.FC = () => {
                 key={d}
                 onClick={() => setSelectedDept(d)}
                 className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all ${
-                  selectedDept === d ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                  selectedDept === d ? 'bg-white border border-slate-200/80 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                 }`}
               >
                 {d}
@@ -150,7 +150,7 @@ export const Careers: React.FC = () => {
                   setPositionApplied(job.title);
                   document.getElementById('application-form')?.scrollIntoView({ behavior: 'smooth' });
                 }}
-                className="px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all flex-shrink-0"
+                className="px-5 py-2.5 bg-white border border-slate-200/80 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all flex-shrink-0"
               >
                 Apply for Role
               </button>

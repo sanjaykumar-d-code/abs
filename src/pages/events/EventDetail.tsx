@@ -3,8 +3,7 @@ import { useParams, Link, Navigate } from 'react-router-dom';
 import { PageHeader } from '../../components/layout/PageHeader';
 import { schoolEvents } from '../../data/events';
 import { EventRSVPModal } from '../../components/widgets/EventRSVPModal';
-import { ImageCarousel } from '../../components/common/ImageCarousel';
-import { Calendar, Clock, MapPin, Ticket, ArrowRight, Share2, ShieldCheck, Users, Images } from 'lucide-react';
+import { Calendar, Clock, MapPin, Ticket, ArrowRight, Share2, ShieldCheck, Users } from 'lucide-react';
 import { useToast } from '../../components/common/ToastContext';
 
 export const EventDetail: React.FC = () => {
@@ -40,34 +39,27 @@ export const EventDetail: React.FC = () => {
 
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         
-        {/* Event Banner Image or Carousel */}
-        {event.carouselImages && event.carouselImages.length > 0 ? (
-          <ImageCarousel
-            images={event.carouselImages}
-            title={event.title}
+        {/* Event Banner Image */}
+        <div className="rounded-3xl overflow-hidden shadow-2xl border border-slate-200 aspect-video">
+          <img
+            src={event.image}
+            alt={event.title}
+            className="w-full h-full object-cover"
           />
-        ) : (
-          <div className="rounded-3xl overflow-hidden shadow-2xl border border-slate-200 aspect-video">
-            <img
-              src={event.image}
-              alt={event.title}
-              className="w-full h-full object-cover"
-            />
-          </div>
-        )}
+        </div>
 
         {/* Event Logistics Summary Box */}
-        <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-3xl bg-white border border-slate-200/80 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-xl">
           <div className="space-y-2">
             <div className="flex items-center gap-2 text-amber-400 font-bold text-xs uppercase tracking-wider">
               <Calendar className="w-4 h-4" />
               <span>{event.formattedDate}</span>
             </div>
-            <div className="flex items-center gap-2 text-slate-300 text-xs sm:text-sm">
+            <div className="flex items-center gap-2 text-slate-700 text-xs sm:text-sm">
               <Clock className="w-4 h-4 text-slate-400" />
               <span>{event.time}</span>
             </div>
-            <div className="flex items-center gap-2 text-slate-300 text-xs sm:text-sm">
+            <div className="flex items-center gap-2 text-slate-700 text-xs sm:text-sm">
               <MapPin className="w-4 h-4 text-slate-400" />
               <span>{event.location}</span>
             </div>
@@ -83,7 +75,7 @@ export const EventDetail: React.FC = () => {
                 <span>Reserve Free Pass</span>
               </button>
             ) : (
-              <span className="px-4 py-2.5 bg-slate-800 text-slate-300 text-xs font-semibold rounded-xl text-center">
+              <span className="px-4 py-2.5 bg-slate-800 text-slate-700 text-xs font-semibold rounded-xl text-center">
                 Open Campus Entry
               </span>
             )}

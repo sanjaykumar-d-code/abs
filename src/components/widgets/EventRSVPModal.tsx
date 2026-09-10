@@ -46,13 +46,13 @@ export const EventRSVPModal: React.FC<EventRSVPModalProps> = ({ event, isOpen, o
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/60 backdrop-blur-xs p-4 flex items-center justify-center animate-fade-in" role="dialog" aria-modal="true">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-50/60 backdrop-blur-xs p-4 flex items-center justify-center animate-fade-in" role="dialog" aria-modal="true">
       <div
         className="w-full max-w-lg bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden animate-slide-up"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Modal Header */}
-        <div className="p-6 bg-slate-900 text-white flex items-start justify-between">
+        <div className="p-6 bg-white border border-slate-200/80 text-white flex items-start justify-between">
           <div>
             <span className="text-xs font-bold uppercase tracking-wider text-amber-400 block mb-1">
               Event Registration & Pass
@@ -115,7 +115,7 @@ export const EventRSVPModal: React.FC<EventRSVPModalProps> = ({ event, isOpen, o
                 onClick={() => {
                   showToast('Downloaded', 'Ticket saved to downloads.', 'info');
                 }}
-                className="px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-all flex items-center gap-2"
+                className="px-5 py-2.5 bg-white border border-slate-200/80 hover:bg-slate-800 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-all flex items-center gap-2"
               >
                 <Download className="w-4 h-4 text-amber-400" />
                 <span>Save Ticket</span>

@@ -120,7 +120,7 @@ export const StudentPortal: React.FC = () => {
 
               <button
                 type="submit"
-                className="w-full py-3 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all shadow-xs"
+                className="w-full py-3 bg-white border border-slate-200/80 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all shadow-xs"
               >
                 Sign In to Scholar Hub
               </button>
@@ -151,7 +151,7 @@ export const StudentPortal: React.FC = () => {
           <div className="space-y-8 animate-fade-in">
             
             {/* Student Header Bar */}
-            <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 text-white flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-xl border border-slate-800">
+            <div className="p-6 sm:p-8 rounded-3xl bg-white border border-slate-200/80 text-white flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-xl border border-slate-800">
               <div className="flex items-center gap-4">
                 <img
                   src={mockStudent.avatar}
@@ -165,7 +165,7 @@ export const StudentPortal: React.FC = () => {
                       {mockStudent.rollNo}
                     </span>
                   </div>
-                  <p className="text-xs text-slate-300">{mockStudent.grade} • {mockStudent.section}</p>
+                  <p className="text-xs text-slate-700">{mockStudent.grade} • {mockStudent.section}</p>
                   <p className="text-[11px] text-amber-400 font-semibold">{mockStudent.house}</p>
                 </div>
               </div>
@@ -222,7 +222,7 @@ export const StudentPortal: React.FC = () => {
                 <div className="overflow-x-auto">
                   <table className="w-full text-left text-xs border-collapse">
                     <thead>
-                      <tr className="bg-slate-900 text-white font-bold uppercase text-[11px]">
+                      <tr className="bg-white border border-slate-200/80 text-white font-bold uppercase text-[11px]">
                         <th className="py-3 px-3">Time</th>
                         <th className="py-3 px-3">Monday</th>
                         <th className="py-3 px-3">Tuesday</th>

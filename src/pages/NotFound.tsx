@@ -26,7 +26,7 @@ export const NotFound: React.FC = () => {
         <div className="flex flex-wrap justify-center gap-3 pt-4">
           <Link
             to="/"
-            className="px-6 py-3.5 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all flex items-center gap-2"
+            className="px-6 py-3.5 bg-white border border-slate-200/80 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all flex items-center gap-2"
           >
             <Home className="w-4 h-4 text-amber-400" />
             <span>Return to Homepage</span>

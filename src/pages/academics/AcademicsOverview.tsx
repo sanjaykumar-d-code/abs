@@ -28,12 +28,12 @@ export const AcademicsOverview: React.FC = () => {
       {/* 1. Academic Pedagogy Pillars */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div className="p-8 rounded-3xl bg-slate-900 text-white border border-slate-800 space-y-3">
+          <div className="p-8 rounded-3xl bg-white border border-slate-200/80 text-white border border-slate-800 space-y-3">
             <div className="w-10 h-10 rounded-xl bg-amber-400/20 text-amber-400 flex items-center justify-center">
               <Layers className="w-5 h-5" />
             </div>
             <h3 className="font-serif text-2xl font-bold">Inquiry-Led Mastery</h3>
-            <p className="text-xs text-slate-300 leading-relaxed font-light">
+            <p className="text-xs text-slate-700 leading-relaxed font-light">
               Students construct knowledge by formulating hypotheses, testing theories empirically in modern labs, and defending their findings.
             </p>
           </div>
@@ -87,7 +87,7 @@ export const AcademicsOverview: React.FC = () => {
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute top-4 left-4">
-                    <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-950/80 text-white backdrop-blur-xs">
+                    <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-50/80 text-white backdrop-blur-xs">
                       Division 0{idx + 1}
                     </span>
                   </div>
@@ -133,7 +133,7 @@ export const AcademicsOverview: React.FC = () => {
                     </div>
                     <Link
                       to={`/academics/${div.slug}`}
-                      className="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-all"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 bg-white border border-slate-200/80 hover:bg-slate-800 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-all"
                     >
                       <span>Explore {div.name}</span>
                       <ArrowRight className="w-3.5 h-3.5 text-amber-400" />

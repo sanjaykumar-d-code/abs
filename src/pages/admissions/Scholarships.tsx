@@ -85,7 +85,7 @@ export const Scholarships: React.FC = () => {
               <div className="pt-4 border-t border-slate-100">
                 <Link
                   to={`/apply?scholarship=${encodeURIComponent(sch.title)}`}
-                  className="w-full flex items-center justify-center gap-2 py-3 px-4 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all"
+                  className="w-full flex items-center justify-center gap-2 py-3 px-4 bg-white border border-slate-200/80 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all"
                 >
                   <span>Apply for this Award</span>
                   <ArrowRight className="w-3.5 h-3.5 text-amber-400" />

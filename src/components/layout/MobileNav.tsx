@@ -48,7 +48,7 @@ export const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose, onOpenSea
     <div className="fixed inset-0 z-50 lg:hidden flex flex-col justify-end animate-fade-in" role="dialog" aria-modal="true">
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-slate-950/60 backdrop-blur-xs transition-opacity"
+        className="fixed inset-0 bg-slate-50/60 backdrop-blur-xs transition-opacity"
         onClick={onClose}
         aria-hidden="true"
       />
@@ -150,22 +150,57 @@ export const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose, onOpenSea
 
                 {isExpanded && item.children && (
                   <div className="pl-4 pr-2 pb-2 space-y-1 animate-fade-in">
-                    {item.children.map((child) => (
-                      <Link
-                        key={child.href}
-                        to={child.href}
-                        onClick={onClose}
-                        className="flex items-center justify-between py-2.5 px-3 rounded-lg text-sm text-slate-700 hover:text-amber-700 hover:bg-amber-50/60 transition-colors"
-                      >
-                        <div>
-                          <p className="font-medium text-slate-800">{child.label}</p>
-                          {child.description && (
-                            <p className="text-xs text-slate-400 mt-0.5 line-clamp-1">{child.description}</p>
-                          )}
-                        </div>
-                        <ArrowRight className="w-3.5 h-3.5 text-slate-300 flex-shrink-0" />
-                      </Link>
-                    ))}
+                    {item.children.map((child) => {
+                      const hasSub = child.children && child.children.length > 0;
+                      const isSubExpanded = !!expandedSections[child.label];
+
+                      if (hasSub) {
+                        return (
+                          <div key={child.href} className="space-y-1">
+                            <button
+                              type="button"
+                              onClick={() => toggleSection(child.label)}
+                              className="w-full flex items-center justify-between py-2.5 px-3 rounded-lg text-sm text-slate-800 font-medium hover:bg-slate-50 transition-colors"
+                            >
+                              <span>{child.label}</span>
+                              <ChevronDown
+                                className={`w-3.5 h-3.5 text-slate-400 transition-transform ${
+                                  isSubExpanded ? 'rotate-180 text-amber-600' : ''
+                                }`}
+                              />
+                            </button>
+
+                            {isSubExpanded && (
+                              <div className="pl-4 space-y-1 border-l-2 border-amber-200 ml-2">
+                                {child.children!.map((subChild) => (
+                                  <Link
+                                    key={subChild.href}
+                                    to={subChild.href}
+                                    onClick={onClose}
+                                    className="flex items-center justify-between py-2 px-3 rounded-lg text-xs font-medium text-slate-600 hover:text-amber-700 hover:bg-amber-50 transition-colors"
+                                  >
+                                    <span>{subChild.label}</span>
+                                    <ArrowRight className="w-3 h-3 text-slate-300" />
+                                  </Link>
+                                ))}
+                              </div>
+                            )}
+                          </div>
+                        );
+                      }
+
+                      return (
+                        <Link
+                          key={child.href}
+                          to={child.href}
+                          onClick={onClose}
+                          className="flex items-center justify-between py-2.5 px-3 rounded-lg text-sm text-slate-700 hover:text-amber-700 hover:bg-amber-50/60 transition-colors"
+                        >
+                          <span className="font-medium text-slate-800">{child.label}</span>
+                          <ArrowRight className="w-3.5 h-3.5 text-slate-300 flex-shrink-0" />
+                        </Link>
+                      );
+                    })}
                   </div>
                 )}
               </div>
@@ -209,7 +244,7 @@ export const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose, onOpenSea
           <Link
             to="/book-a-visit"
             onClick={onClose}
-            className="w-full flex items-center justify-center gap-2 py-3 px-4 bg-slate-900 hover:bg-slate-800 text-white font-medium text-sm rounded-xl transition-all"
+            className="w-full flex items-center justify-center gap-2 py-3 px-4 bg-white border border-slate-200/80 hover:bg-slate-800 text-white font-medium text-sm rounded-xl transition-all"
           >
             <Calendar className="w-4 h-4 text-amber-400" />
             <span>Book a Campus Tour</span>

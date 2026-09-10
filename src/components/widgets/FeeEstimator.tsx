@@ -36,7 +36,7 @@ export const FeeEstimator: React.FC = () => {
     <div className="bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden">
       
       {/* Header */}
-      <div className="p-6 sm:p-8 bg-slate-900 text-white">
+      <div className="p-6 sm:p-8 bg-white border border-slate-200/80 text-white">
         <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-400 mb-1">
           <DollarSign className="w-4 h-4" />
           <span>Transparent Tuition Estimator</span>
@@ -170,7 +170,7 @@ export const FeeEstimator: React.FC = () => {
               </div>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-900 text-white mt-4">
+            <div className="p-4 rounded-xl bg-white border border-slate-200/80 text-white mt-4">
               <div className="flex justify-between items-baseline mb-1">
                 <span className="text-xs text-slate-400 uppercase font-medium">Estimated Annual Total</span>
                 <span className="font-serif text-3xl font-bold text-amber-400">

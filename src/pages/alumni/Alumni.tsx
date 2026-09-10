@@ -89,7 +89,7 @@ export const Alumni: React.FC = () => {
           {testimonialsData.filter(t => t.affiliation === 'Alumni' || t.affiliation === 'Student').map((al) => (
             <div
               key={al.id}
-              className="p-8 rounded-3xl bg-slate-900 text-white border border-slate-800 space-y-6 flex flex-col justify-between"
+              className="p-8 rounded-3xl bg-white border border-slate-200/80 text-white border border-slate-800 space-y-6 flex flex-col justify-between"
             >
               <p className="text-sm sm:text-base font-light italic leading-relaxed text-slate-200">
                 &ldquo;{al.quote}&rdquo;
