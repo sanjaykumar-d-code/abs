@@ -215,7 +215,20 @@ export const Navbar: React.FC = () => {
                                           : 'hover:bg-slate-50 text-slate-700'
                                       }`}
                                       role="menuitem"
-                                      onClick={() => setActiveDropdown(null)}
+                                      onClick={() => {
+                                      setActiveDropdown(null);
+                                      if (child.href && child.href.includes('#')) {
+                                        const hashId = child.href.split('#')[1];
+                                        setTimeout(() => {
+                                          const el = document.getElementById(hashId) || document.querySelector('[data-anchor="' + hashId + '"]');
+                                          if (el) {
+                                            const yOffset = -90;
+                                            const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                                            window.scrollTo({ top: y, behavior: 'smooth' });
+                                          }
+                                        }, 50);
+                                      }
+                                    }}
                                     >
                                       <span className="text-xs font-semibold text-slate-900 group-hover/sub:text-amber-700 transition-colors">
                                         {child.label}
@@ -236,7 +249,20 @@ export const Navbar: React.FC = () => {
                                                   ? 'bg-amber-50 text-amber-900 font-bold border-l-2 border-amber-500'
                                                   : 'hover:bg-slate-50 text-slate-700 hover:text-amber-700'
                                               }`}
-                                              onClick={() => setActiveDropdown(null)}
+                                              onClick={() => {
+                                      setActiveDropdown(null);
+                                      if (child.href && child.href.includes('#')) {
+                                        const hashId = child.href.split('#')[1];
+                                        setTimeout(() => {
+                                          const el = document.getElementById(hashId) || document.querySelector('[data-anchor="' + hashId + '"]');
+                                          if (el) {
+                                            const yOffset = -90;
+                                            const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                                            window.scrollTo({ top: y, behavior: 'smooth' });
+                                          }
+                                        }, 50);
+                                      }
+                                    }}
                                             >
                                               <span>{subChild.label}</span>
                                               <ArrowRight className="w-3 h-3 text-slate-300" />
@@ -259,7 +285,20 @@ export const Navbar: React.FC = () => {
                                       : 'hover:bg-slate-50 text-slate-700'
                                   }`}
                                   role="menuitem"
-                                  onClick={() => setActiveDropdown(null)}
+                                  onClick={() => {
+                                      setActiveDropdown(null);
+                                      if (child.href && child.href.includes('#')) {
+                                        const hashId = child.href.split('#')[1];
+                                        setTimeout(() => {
+                                          const el = document.getElementById(hashId) || document.querySelector('[data-anchor="' + hashId + '"]');
+                                          if (el) {
+                                            const yOffset = -90;
+                                            const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                                            window.scrollTo({ top: y, behavior: 'smooth' });
+                                          }
+                                        }, 50);
+                                      }
+                                    }}
                                 >
                                   <div className="flex items-center justify-between">
                                     <span className="text-xs font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">
@@ -288,7 +327,20 @@ export const Navbar: React.FC = () => {
                               to={child.href}
                               className="group flex flex-col p-2.5 rounded-xl hover:bg-slate-50 transition-all"
                               role="menuitem"
-                              onClick={() => setActiveDropdown(null)}
+                              onClick={() => {
+                                      setActiveDropdown(null);
+                                      if (child.href && child.href.includes('#')) {
+                                        const hashId = child.href.split('#')[1];
+                                        setTimeout(() => {
+                                          const el = document.getElementById(hashId) || document.querySelector('[data-anchor="' + hashId + '"]');
+                                          if (el) {
+                                            const yOffset = -90;
+                                            const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                                            window.scrollTo({ top: y, behavior: 'smooth' });
+                                          }
+                                        }, 50);
+                                      }
+                                    }}
                             >
                               <div className="flex items-center justify-between">
                                 <span className="text-xs font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">
@@ -388,7 +440,20 @@ export const Navbar: React.FC = () => {
                               to={child.href}
                               className="group flex flex-col p-2.5 rounded-xl hover:bg-slate-50 transition-all"
                               role="menuitem"
-                              onClick={() => setActiveDropdown(null)}
+                              onClick={() => {
+                                      setActiveDropdown(null);
+                                      if (child.href && child.href.includes('#')) {
+                                        const hashId = child.href.split('#')[1];
+                                        setTimeout(() => {
+                                          const el = document.getElementById(hashId) || document.querySelector('[data-anchor="' + hashId + '"]');
+                                          if (el) {
+                                            const yOffset = -90;
+                                            const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                                            window.scrollTo({ top: y, behavior: 'smooth' });
+                                          }
+                                        }, 50);
+                                      }
+                                    }}
                             >
                               <span className="text-xs font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">
                                 {child.label}

@@ -7,7 +7,6 @@ export const ScrollToTop = () => {
   useEffect(() => {
     if (hash) {
       const id = hash.replace('#', '');
-      // Try immediate and slightly delayed to ensure DOM is ready
       const scrollToElement = () => {
         const el = document.getElementById(id) || document.querySelector('[data-anchor="' + id + '"]');
         if (el) {
@@ -17,9 +16,16 @@ export const ScrollToTop = () => {
         }
       };
 
+      // Check multiple times to guarantee scroll after routing and rendering
       scrollToElement();
-      const timer = setTimeout(scrollToElement, 150);
-      return () => clearTimeout(timer);
+      const t1 = setTimeout(scrollToElement, 50);
+      const t2 = setTimeout(scrollToElement, 150);
+      const t3 = setTimeout(scrollToElement, 350);
+      return () => {
+        clearTimeout(t1);
+        clearTimeout(t2);
+        clearTimeout(t3);
+      };
     } else {
       window.scrollTo({
         top: 0,
